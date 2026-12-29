@@ -27,3 +27,7 @@ Made with Natural Earth. Free vector and raster map data at [naturalearthdata.co
 Where visible in ONYX gameplay previews for card games, court artwork is adapted from Dmitry Fomin’s [English-pattern playing cards](https://commons.wikimedia.org/wiki/File:English_pattern_playing_cards_deck.svg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), recolored and adapted to ONYX card layouts. ONYX original design elements and the third-party artwork retain their respective rights.
 
 If additional separately licensed materials are identified, their original terms control those materials. This notice is not a grant of third-party rights by ONYX.
+
+The same notices apply where these sources appear in the already-public
+Game Room spotlight preview videos and runtime model textures under
+Media/GameRoom/. The spotlight videos contain video only, with no audio streams.

@@ -1,0 +1,174 @@
+{
+  "format": 1,
+  "version": "media-a6e3abdc0cb3a20eabbb56b26e2602188feb6157d9a056d9513e8c35abc32e3f",
+  "assets": {
+    "Media/GameRoom/brand/spotlight/air-hockey-clean.mp4": {
+      "bytes": 358001,
+      "sha256": "d3929fed2ff40c6c0a55fbb257e9af6d039284a2b389ce3d998cf579b674a584"
+    },
+    "Media/GameRoom/brand/spotlight/air-hockey.mp4": {
+      "bytes": 241053,
+      "sha256": "95e4ec64371878e1b6c58ca0c0f9da9307f5374f90022e0dc62c35331dad27fa"
+    },
+    "Media/GameRoom/brand/spotlight/basketball-clean.mp4": {
+      "bytes": 735833,
+      "sha256": "66e1af519ae42e9de403bd4f6a3bc7c6b2e1b241e647efd6b9e0bcf01adf05b9"
+    },
+    "Media/GameRoom/brand/spotlight/basketball.mp4": {
+      "bytes": 688019,
+      "sha256": "1c8c1be1f3f3526142c8838a8a6404874309902c3b98bf7b97878666cf68dfcb"
+    },
+    "Media/GameRoom/brand/spotlight/bowling-clean.mp4": {
+      "bytes": 1594962,
+      "sha256": "ad86b71084de6fb260a8fc583d706e477a253e096598107d078150ddb75ffe5e"
+    },
+    "Media/GameRoom/brand/spotlight/bowling.mp4": {
+      "bytes": 1369516,
+      "sha256": "e9bbb2d129a7fb89b679008bc409915d8ba4c53eb3871a290ca243a2f7abbe0b"
+    },
+    "Media/GameRoom/brand/spotlight/chess-clean.mp4": {
+      "bytes": 115385,
+      "sha256": "1d3fe9c5157348d6afc973400c6c2cc40079e7eb97db3496a81b7e3b61620696"
+    },
+    "Media/GameRoom/brand/spotlight/chess.mp4": {
+      "bytes": 97638,
+      "sha256": "4d4481f2368ce6f73c5512e9c3a070dba88b6174b00b1d0024b077b98d84ed36"
+    },
+    "Media/GameRoom/brand/spotlight/colour-rush-clean.mp4": {
+      "bytes": 174756,
+      "sha256": "18cbe9138d2627e04a9a667a9ec3e8dad07e0e8cf3d79bba47c141aa2f72ebcd"
+    },
+    "Media/GameRoom/brand/spotlight/colour-rush.mp4": {
+      "bytes": 127770,
+      "sha256": "0fb97f0a9be0d9b2cea05888134bbe144fb98f133f46e32fcd931800a7c141d7"
+    },
+    "Media/GameRoom/brand/spotlight/darts-clean.mp4": {
+      "bytes": 145910,
+      "sha256": "2bede5c14ebe4c435121dc96c5a0d04edf3e8d6e7e5ee32d6ed7e8ab88f3d875"
+    },
+    "Media/GameRoom/brand/spotlight/darts.mp4": {
+      "bytes": 128502,
+      "sha256": "4af3812f144e0a20c39cad3f7ec40d2a2639712d2d3fa055dfaa8eb02ac4e9de"
+    },
+    "Media/GameRoom/brand/spotlight/draw-guess-clean.mp4": {
+      "bytes": 99198,
+      "sha256": "cfada5f2ff465137f0141aee092e9a92d96d2128c4758505bf504ccd58be3a05"
+    },
+    "Media/GameRoom/brand/spotlight/draw-guess.mp4": {
+      "bytes": 92089,
+      "sha256": "38b63229d6606986bcdd5399de40d444f6948d8ccd71d5cc762da74eb7c907fd"
+    },
+    "Media/GameRoom/brand/spotlight/guess-location-clean.mp4": {
+      "bytes": 266622,
+      "sha256": "9cf46d2335bc4c962b87f12f6e50a6de78282c5e63650d23ea9d0a49e862214b"
+    },
+    "Media/GameRoom/brand/spotlight/guess-location.mp4": {
+      "bytes": 225522,
+      "sha256": "0c5c79d75c0607b5c2257b2b61e324e29bf513eec7b48380c7379acf26c6c5fc"
+    },
+    "Media/GameRoom/brand/spotlight/minigolf.mp4": {
+      "bytes": 2008781,
+      "sha256": "f4d729e620dffae92a7295d0c4534b2c5baa83f370d257e07acdd64678c694a9"
+    },
+    "Media/GameRoom/brand/spotlight/pool.mp4": {
+      "bytes": 521844,
+      "sha256": "d443123d154cd67ab7b66cc578d576e7fdb086fe040c48cd1b4f29f40f1cf714"
+    },
+    "Media/GameRoom/brand/spotlight/social-deduction-clean.mp4": {
+      "bytes": 266653,
+      "sha256": "0350951bada303e7f9f02b42bab44fd44e5e5ff4abe6e4e3b825fdf495ad40e5"
+    },
+    "Media/GameRoom/brand/spotlight/social-deduction.mp4": {
+      "bytes": 222668,
+      "sha256": "e0ef313e9be88a72c1b8c82e175ac6f2da053791d5aba12580d3485aa78a1eb1"
+    },
+    "Media/GameRoom/brand/spotlight/trivia-clean.mp4": {
+      "bytes": 164602,
+      "sha256": "7e10e4f2a1bf2a7c4c31e69d188712fcc86b0258376a263b88530869dc3dfe31"
+    },
+    "Media/GameRoom/brand/spotlight/trivia.mp4": {
+      "bytes": 148774,
+      "sha256": "e31854fc37468c2f6237ade64ead6c2dcdfdb5b58486ec716b303c0b030192b5"
+    },
+    "Media/GameRoom/brand/spotlight/word-bomb-clean.mp4": {
+      "bytes": 251194,
+      "sha256": "c12d335f86a8e0dc37f7c1bd76e9dbd1870759819a7c7772370e3d3a6efbc605"
+    },
+    "Media/GameRoom/brand/spotlight/word-bomb.mp4": {
+      "bytes": 245234,
+      "sha256": "6407fe208247c967fb3a7c85e606131b926d77f2b441cdda7c2fbe7b90a96daf"
+    },
+    "Media/GameRoom/games/blackjack-chip-1.glb": {
+      "bytes": 221660,
+      "sha256": "5e7a4a5f1a42fdb390ae4517b2b4fb927591d4673e956a41610968ca66f3826f"
+    },
+    "Media/GameRoom/games/blackjack-chip-10.glb": {
+      "bytes": 233976,
+      "sha256": "ecb5785830697bade0743723f7c6d74fbf3a25ea94b00859c605b67dbdd51883"
+    },
+    "Media/GameRoom/games/blackjack-chip-100.glb": {
+      "bytes": 246268,
+      "sha256": "80a093c9d4f4a4208ff874dffb41cb9081b3be03b987529160ca6a4bd7c470ba"
+    },
+    "Media/GameRoom/games/blackjack-chip-25.glb": {
+      "bytes": 239664,
+      "sha256": "147158260206b7f9ab10368a3f9dd7814a9e96ad92f86e4d6f225ca410e33752"
+    },
+    "Media/GameRoom/games/blackjack-chip-5.glb": {
+      "bytes": 228676,
+      "sha256": "14717f933c5a961109f4626708d3abb53001a04a7452397b1603a002909ca66b"
+    },
+    "Media/GameRoom/games/blackjack-chip-500.glb": {
+      "bytes": 253260,
+      "sha256": "ac1276ad8baff21efe3aa9854b3d86e800fb18a467b49806b0886021bf3904a8"
+    },
+    "Media/GameRoom/games/blackjack-cut.glb": {
+      "bytes": 41876,
+      "sha256": "827730f9ce6dc0fc084a1706e0ee5e4b5341009edf16b71e625949cf377b19e7"
+    },
+    "Media/GameRoom/games/blackjack-deck.glb": {
+      "bytes": 6190408,
+      "sha256": "46731b3f6c79e494d44594cf19fa6a94e0c1c62eff41a4c1304793d0321ed324"
+    },
+    "Media/GameRoom/games/blackjack-scene.glb": {
+      "bytes": 4195104,
+      "sha256": "f6fccb15205b9ce7494c27c062eb40f396630b0f072269032539db194443a7a9"
+    },
+    "Media/GameRoom/games/blackjack-tray.glb": {
+      "bytes": 1906044,
+      "sha256": "2133dd5e0366af332e73d5ffc829dd73bb93a48373591b0fc68a48c74ac6da77"
+    },
+    "Media/GameRoom/games/roulette-chip-1.glb": {
+      "bytes": 181224,
+      "sha256": "becb473a7592bda66e9b9b11702dd449d7746105d257e056da71550e50f50146"
+    },
+    "Media/GameRoom/games/roulette-chip-10.glb": {
+      "bytes": 193736,
+      "sha256": "2b311f17cfd8cfa06e8a1a8d50b75af5e5c3949d1d73d6683e5060a12380f2c8"
+    },
+    "Media/GameRoom/games/roulette-chip-100.glb": {
+      "bytes": 206028,
+      "sha256": "db3e1bdfcf94bff0b2fb7bfae8738dacd74147fbcbce4a3f5c5f8ad925c6224c"
+    },
+    "Media/GameRoom/games/roulette-chip-25.glb": {
+      "bytes": 199424,
+      "sha256": "d4c4186a43d9945437882c115c016eb61fc58f8634113f0e3d9cdc913c4d07c2"
+    },
+    "Media/GameRoom/games/roulette-chip-5.glb": {
+      "bytes": 188428,
+      "sha256": "80211fdee92c2fb7a55836e9cf3e6ee1aea58976aa570a5bba9aad04f32635ac"
+    },
+    "Media/GameRoom/games/roulette-chip-500.glb": {
+      "bytes": 213024,
+      "sha256": "a7d8641877b60a209e25340f0c9fa173cf11ba75acac26d36dfbdb4c35564b94"
+    },
+    "Media/GameRoom/games/roulette-table.glb": {
+      "bytes": 2929168,
+      "sha256": "b877d4fc522e996acbc93a3f2c96641a44f8c5fadb63f80c5545df48ca60fee9"
+    },
+    "Media/GameRoom/games/roulette-wheel.glb": {
+      "bytes": 5635600,
+      "sha256": "835382f77c53e53d118611c8d15ad647cab437da7e74d46683408c017bd7de08"
+    }
+  }
+}
