@@ -1,6 +1,6 @@
 # ONYX Assets
 
-Public runtime model downloads for ONYX games. Game source, server code and credentials are not included. Artwork and models remain copyrighted by their respective owners; public download does not grant redistribution rights.
+Public runtime model downloads for ONYX games. Game source, server code and credentials are not included. ONYX-owned artwork and models are available for non-commercial artwork, fan art and private local experimentation under the [ONYX Fan Art and Personal Use License](LICENSE). Production and commercial use require permission. [Third-party materials](THIRD_PARTY_NOTICES.md) retain their original terms.
 
 The `Images/` tree contains only previously public Clash and Game Room web
 images (including public practice-game artwork). Its independent SHA-256
