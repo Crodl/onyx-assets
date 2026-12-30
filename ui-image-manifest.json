@@ -1,0 +1,289 @@
+{
+  "assets": {
+    "Images/Clash/Ui/arena-aliens.webp": {
+      "bytes": 168802,
+      "sha256": "318a456e6102506fccb3a4843f91eb1177a721b67d6aacdf4f743119556f6452"
+    },
+    "Images/Clash/Ui/arena-robots.webp": {
+      "bytes": 167410,
+      "sha256": "afb39160ac702bda9f482d8a5b35fc93c20b35a130a72d3a650a187f8e96a6f6"
+    },
+    "Images/Clash/Ui/chest-common-closed.webp": {
+      "bytes": 20480,
+      "sha256": "7cf2079e2d242d846cd477c822c1980231ad2a514e96cbada9637bbeb8c52129"
+    },
+    "Images/Clash/Ui/chest-common-empty.webp": {
+      "bytes": 19540,
+      "sha256": "b476233eb152881030955b171665b50e41b7e64ece4c533abc6570a46a14a7cb"
+    },
+    "Images/Clash/Ui/chest-common-reveal.webp": {
+      "bytes": 20086,
+      "sha256": "6bee5504fda8989761fb464777dc44dc00c6ede4f2816ff604d5ab22b958201d"
+    },
+    "Images/Clash/Ui/chest-epic-closed.webp": {
+      "bytes": 21942,
+      "sha256": "2db46048fc026a4a613af547429a73aae7131a3633f4e041254af3047b71f5f4"
+    },
+    "Images/Clash/Ui/chest-epic-empty.webp": {
+      "bytes": 20174,
+      "sha256": "edd6bfee80a87e1412fe6d725980e26a37ddcf129b7d4f99b2f57c55c66ac8b3"
+    },
+    "Images/Clash/Ui/chest-epic-reveal.webp": {
+      "bytes": 20782,
+      "sha256": "bd7efa5182d0571dd539b4857ccd81f1909bd3e9049f3a301fc54f08847ec3ff"
+    },
+    "Images/Clash/Ui/chest-legendary-closed.webp": {
+      "bytes": 25652,
+      "sha256": "d7ecbe387e59c03eadfe2dbcd4401ba878ac0be79c87ac0b377610af52f3cf52"
+    },
+    "Images/Clash/Ui/chest-legendary-empty.webp": {
+      "bytes": 23340,
+      "sha256": "2debedb0e9be01673749e0eff52b0bffa4b4797ef2672c03f1947ac84c31be1e"
+    },
+    "Images/Clash/Ui/chest-legendary-reveal.webp": {
+      "bytes": 23896,
+      "sha256": "37e9c4cb0d535b8d0312159cda908966e134430858984b15cbbe466afbeab3b3"
+    },
+    "Images/Clash/Ui/chest-mythic-closed.webp": {
+      "bytes": 25348,
+      "sha256": "3cba10d9b76b0268d14047cd00cafa05f31cdf7470342ed5861f6cfca076d905"
+    },
+    "Images/Clash/Ui/chest-mythic-empty.webp": {
+      "bytes": 23380,
+      "sha256": "1a9b2dffec27a6e8acb28c957cf1ddf3734d826dfd0da5cb20db94ac60c1da1d"
+    },
+    "Images/Clash/Ui/chest-mythic-reveal.webp": {
+      "bytes": 24752,
+      "sha256": "76865c6c6a4ec1fa6d30e9a714ce945f17c8614f58d78d95c410d4e204375ae5"
+    },
+    "Images/Clash/Ui/chest-rare-closed.webp": {
+      "bytes": 23202,
+      "sha256": "bbb17d39bab31d70af08efaf8fd1e21bfdbd927c9a568ea0c1bf33957fc9bf1a"
+    },
+    "Images/Clash/Ui/chest-rare-empty.webp": {
+      "bytes": 22200,
+      "sha256": "4ac9a90624c8555e4fb06f42b2371a14acc2d00e460e122f9ac2470e642414e0"
+    },
+    "Images/Clash/Ui/chest-rare-reveal.webp": {
+      "bytes": 22644,
+      "sha256": "0313c389a94e4715a0b088695b399e54a676831697ce13975758dcc9120888c3"
+    },
+    "Images/Clash/Ui/chest-uncommon-closed.webp": {
+      "bytes": 19044,
+      "sha256": "e6a5ec2d9a23a9d2fc4ee7ac872d0d480629cb08d81743da1e2ff3ea8877d35f"
+    },
+    "Images/Clash/Ui/chest-uncommon-empty.webp": {
+      "bytes": 18568,
+      "sha256": "45b5e7fe84990f5ec0cc2f7d74d38587a36d5d9dbe44c317a8abc57f49348874"
+    },
+    "Images/Clash/Ui/chest-uncommon-reveal.webp": {
+      "bytes": 19668,
+      "sha256": "d6cf0a84ef31b177e7d6dc3af1056e845f9df465200d39852643514af30df553"
+    },
+    "Images/Clash/Ui/coin.webp": {
+      "bytes": 5638,
+      "sha256": "229b3427f451fba7459dd6864274a5352c2404250743ec9d643e92bc620f5801"
+    },
+    "Images/Clash/Ui/gem.webp": {
+      "bytes": 4694,
+      "sha256": "3f8c6358c3152e56d3b789f677fab6ab70de386f2cf2a5c50308736d30781d16"
+    },
+    "Images/Clash/Ui/hero-00.webp": {
+      "bytes": 92196,
+      "sha256": "f9b21981ef2763df9e96501a69295f219110ab409ff3925b08fae365b97a550e"
+    },
+    "Images/Clash/Ui/hero-01.webp": {
+      "bytes": 62012,
+      "sha256": "0c510bcf7946048ceb41ce26274bba0331603978b7e0172170e090034197eab0"
+    },
+    "Images/Clash/Ui/hero-02.webp": {
+      "bytes": 116226,
+      "sha256": "4384cef41211e2280d2e08ea274dd13a62349d5e25a8771ac0377c842c3470da"
+    },
+    "Images/Clash/Ui/hero-03.webp": {
+      "bytes": 158074,
+      "sha256": "24cb757b3b61f861a7b5913a734a6e08ee5a1519d9eb0d80227c506f48f3fa95"
+    },
+    "Images/Clash/Ui/hero-04.webp": {
+      "bytes": 115388,
+      "sha256": "dd1b03ac9ab9ee897170a453f45fb31861e7ba85bd18d467a4b7f913df83d5fa"
+    },
+    "Images/Clash/Ui/hero-05.webp": {
+      "bytes": 114198,
+      "sha256": "56834f3e59758ad746897dab19d920dc1f2f1c61fdd9fbd4493c0806b690d440"
+    },
+    "Images/Clash/Ui/hero-06.webp": {
+      "bytes": 120068,
+      "sha256": "015480a7578bb28e0f3deff7ceb52fa92b8f4224e714e2becc9a53b9cdf0cccb"
+    },
+    "Images/Clash/Ui/hero-09.webp": {
+      "bytes": 143406,
+      "sha256": "13aab2fe42b59c7df6eebbd1de9a98b404fd771261fd750c1e23d615c37c364d"
+    },
+    "Images/Clash/Ui/hero-10.webp": {
+      "bytes": 84620,
+      "sha256": "0566685e88901ef5d0a90265267b750e2abdaa3e850126a01f743d32c9dc280f"
+    },
+    "Images/Clash/Ui/hero-11.webp": {
+      "bytes": 123846,
+      "sha256": "04904b17599f2195229a28e1b809e719c8bcb0c87892e2a5d906a0649de92b20"
+    },
+    "Images/Clash/Ui/hero-12.webp": {
+      "bytes": 135704,
+      "sha256": "b7e91e8accef6cec418f136d6cbe953c3c39d8e717042dbdc86af0867b59f5b1"
+    },
+    "Images/Clash/Ui/hero-13.webp": {
+      "bytes": 99554,
+      "sha256": "08b706492af9622b639eda53dc5cc9f6a8053c83fb5c03ee5012046fa837190e"
+    },
+    "Images/Clash/Ui/hero-14.webp": {
+      "bytes": 98792,
+      "sha256": "d8eea60502d7625da861e4de6632f76bbc7df20735688fc50c5f018a85d9de81"
+    },
+    "Images/Clash/Ui/hero-15.webp": {
+      "bytes": 97138,
+      "sha256": "1353265506dfba9a93e007e4f853f6dda18013b80dc697cd90c0ed341827820e"
+    },
+    "Images/Clash/Ui/hero-16.webp": {
+      "bytes": 97250,
+      "sha256": "4d63d4d8c2b317c9d41ba867e3a67d2f32e6026881fb165d3fed84a649b015c3"
+    },
+    "Images/Clash/Ui/hero-19.webp": {
+      "bytes": 114430,
+      "sha256": "d711d7c6acba919adeeb11ee96e6f21f1ba98549940b15d453addafc94309e02"
+    },
+    "Images/Clash/Ui/hero-22.webp": {
+      "bytes": 118494,
+      "sha256": "627f53f4fdd36915a1967c7569ef3bfc9828d13f2bb876786dc542faa9416b9b"
+    },
+    "Images/Clash/Ui/hero-23.webp": {
+      "bytes": 95780,
+      "sha256": "ba791744cdfb6d096be3b665e3954c742853c8dd34a51a5fa4ec45a5c5d3372d"
+    },
+    "Images/Clash/Ui/hero-24.webp": {
+      "bytes": 67288,
+      "sha256": "b66f0e69760ecb1d982466a869675b661ab9d8ce977c7623fbf624fe5a095a2e"
+    },
+    "Images/Clash/Ui/hero-25.webp": {
+      "bytes": 98176,
+      "sha256": "15248c3eae175ad201f1b2f814a30e31f72c8ce6b91e793ebf655e44b74a319e"
+    },
+    "Images/Clash/Ui/hero-26.webp": {
+      "bytes": 119416,
+      "sha256": "83e342025b2b803d0808a18b4fe3314c829cc957918167e3e4f4e3f413340929"
+    },
+    "Images/Clash/Ui/hero-27.webp": {
+      "bytes": 162932,
+      "sha256": "2494e37c76a6ac4c83cf30c9065ce9c6b97544492f17d61bea0e60850fb39917"
+    },
+    "Images/Clash/Ui/island.webp": {
+      "bytes": 96872,
+      "sha256": "6d2f82287f84bdad6f890e0ca97303cd58e52daadd90f625285d44291c6886f1"
+    },
+    "Images/Clash/Ui/loading-mobile.webp": {
+      "bytes": 161812,
+      "sha256": "fa7997de41eceb3d5922b55aa569a0acd0df4c16b753245f96f3326a8bdd7469"
+    },
+    "Images/Clash/Ui/nav-battle.webp": {
+      "bytes": 13046,
+      "sha256": "74a20669897cd9854b6468aa2ac3d6605226c1e5e5d8cda7f730e3b2f9cd3d47"
+    },
+    "Images/Clash/Ui/nav-chests.webp": {
+      "bytes": 11322,
+      "sha256": "320124d4240043619fa1ab3eb25eb7d3ad355abaf670f9282ebbd6e01336ea41"
+    },
+    "Images/Clash/Ui/nav-collection.webp": {
+      "bytes": 10238,
+      "sha256": "a55f906d30976a47e151c6eedb1051a0af2304010a2e549e390fba02f4a50e73"
+    },
+    "Images/Clash/Ui/nav-guide.webp": {
+      "bytes": 9878,
+      "sha256": "207e6c81a369f3a975aa48835bb2a762ebc5dc738316c778e51ef26852837e62"
+    },
+    "Images/Clash/Ui/nav-trophies.webp": {
+      "bytes": 11028,
+      "sha256": "9cc704565b359df4502be974d705ae0ef55bcef217a34a0c52777456f03d022e"
+    },
+    "Images/Clash/Ui/p-07.webp": {
+      "bytes": 27408,
+      "sha256": "7e292020b8ce6d2b58e5825adf250b3976d88cb843c4cfcd480db1d9cf891b4f"
+    },
+    "Images/Clash/Ui/p-08.webp": {
+      "bytes": 24568,
+      "sha256": "bd01cec98c6488590a1843dc7233352245b5d533b72b2a046f40ca59ecae40f1"
+    },
+    "Images/Clash/Ui/p-17.webp": {
+      "bytes": 29824,
+      "sha256": "86fef7a21f76406db23a62033463e23879f3e39f3d26f7a4464c1d3e38020c9a"
+    },
+    "Images/Clash/Ui/p-18.webp": {
+      "bytes": 23518,
+      "sha256": "1cbdc46cdddc4cb15f8470d2735be48bfea9a35f1def8553f00c1a546c28e642"
+    },
+    "Images/Clash/Ui/p-20.webp": {
+      "bytes": 15362,
+      "sha256": "cd82c5294a5b0e19133722338dbe269ec478b2dc71662c97717d54c5f48d6c41"
+    },
+    "Images/Clash/Ui/p-21.webp": {
+      "bytes": 13926,
+      "sha256": "81cd1d096e39705c8ba2056fb710b408b60c46f7a2a6fbdb938c22f2f4b0112f"
+    },
+    "Images/Clash/Ui/radar.webp": {
+      "bytes": 58162,
+      "sha256": "29cc7362e68f7da230f692047a813c1896d310219c0f5a3f15f17e792b23aebf"
+    },
+    "Images/Clash/Ui/road-arena-cryostation.webp": {
+      "bytes": 76294,
+      "sha256": "0f156246559d04b0ed4d0239201eb9daa7e74b3d80b1a05cedf752db38d7130e"
+    },
+    "Images/Clash/Ui/road-arena-ember-foundry.webp": {
+      "bytes": 57922,
+      "sha256": "91bd34eaaa8b301aa1d098e79aacf1f9547664c0fc11a7eab0a1f37ceead746e"
+    },
+    "Images/Clash/Ui/road-arena-prism-sanctum.webp": {
+      "bytes": 68936,
+      "sha256": "0920cc58340dfad1621c259d98b70542db2001a9973ad280e040d14c459191e1"
+    },
+    "Images/Clash/Ui/road-arena-rustbelt-junction.webp": {
+      "bytes": 79254,
+      "sha256": "feee8566c0e596810b555892f75fe0bf29498eefd7d8c21b3e1fd0dfc8164cd4"
+    },
+    "Images/Clash/Ui/road-arena-sector-zero.webp": {
+      "bytes": 40212,
+      "sha256": "2e8370a9a7972fc0c6b94ad83b2e80de5e9d619c1ccbb26ae1167d54d74cf756"
+    },
+    "Images/Clash/Ui/road-arena-verdant-nexus.webp": {
+      "bytes": 90792,
+      "sha256": "ac6c29b6210586128478423905099f1b0b7594bb7b53251596429e3308988cd0"
+    },
+    "Images/Clash/Ui/road-coin.webp": {
+      "bytes": 5302,
+      "sha256": "3754c107ef3cf9d0f2b763ef1de1df194723b1bf2ca7da539f72bad098fa2631"
+    },
+    "Images/Clash/Ui/road-cryostation.webp": {
+      "bytes": 43786,
+      "sha256": "b43fd2ecfe3bd0935db09b0d06e2239b60036a91ea8314e0356f85b1fee63e83"
+    },
+    "Images/Clash/Ui/road-ember-foundry.webp": {
+      "bytes": 37058,
+      "sha256": "6d24e72532b87aaa6c36d2ace194e8b9b057ff359b2bc0fcb22400606bb73d24"
+    },
+    "Images/Clash/Ui/road-prism-sanctum.webp": {
+      "bytes": 40532,
+      "sha256": "e186eb6cab2d08c0c18cd88ca2cbcf6cec66d62516e81fc5412091e27cc581d5"
+    },
+    "Images/Clash/Ui/road-rustbelt-junction.webp": {
+      "bytes": 42188,
+      "sha256": "0d42987ab9b6a261a61873f1399493ffab5b31d7dd00e44df2e7af7d3f75b8be"
+    },
+    "Images/Clash/Ui/road-sector-zero.webp": {
+      "bytes": 44950,
+      "sha256": "8d01de5be095279eb06d4fc8c94d44d2d86c1a16c145e26c2ccfdecb064f1d2a"
+    },
+    "Images/Clash/Ui/road-verdant-nexus.webp": {
+      "bytes": 53988,
+      "sha256": "dc9c40bad67f4a9ed8f215e6c8f4bf0b3ef75c20dc44e5cbf3182800fef23edf"
+    }
+  },
+  "format": 1
+}
