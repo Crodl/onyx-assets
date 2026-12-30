@@ -1,96 +1,96 @@
 {
   "assets": {
     "Compact/Animated/Bastion.glb": {
-      "bytes": 1009484,
-      "sha256": "98ac215d60cb6aa4b0b1ccb1a52db5dfd4c0763a9a076e635a0ad6fed3447366"
+      "bytes": 1023836,
+      "sha256": "59fea9d748ce2d83d1addb24fbc57d43dc4fa6be0a2e80d8c71f3d5ca6e9f703"
     },
     "Compact/Animated/BoomBot.glb": {
-      "bytes": 1208000,
-      "sha256": "43b4b7b5d10d5db513bcf696ddca8fda01ff32e71abb42fe2d428ee8fc4aa557"
+      "bytes": 1244116,
+      "sha256": "81493d5ea9094f8b3223cb3999d7ee6fb62d7682e8c43840764c8313e3654c86"
     },
     "Compact/Animated/Bulwark.glb": {
-      "bytes": 1642044,
-      "sha256": "b1d48b8fc693bf544fd620e63a39528daa4897b8d9152bc50a12f5ab2da37fd9"
+      "bytes": 1654192,
+      "sha256": "961c7c592367fa0d5868980cc4345733a75d91eaf7043f25ed49443f6ff63bf9"
     },
     "Compact/Animated/Cinder.glb": {
-      "bytes": 1237420,
-      "sha256": "e38d23605d612614f31a7bb41ad8666858de613282d61aac4e2cd6195da46b29"
+      "bytes": 1363212,
+      "sha256": "09baf5525020c6b7d65caa294c37ce3829041c666a6b3b65543ad828ae7e01fb"
     },
     "Compact/Animated/Cryo.glb": {
-      "bytes": 1280968,
-      "sha256": "2171116df655132aa40139df7ced95c8b104382bd53dbef4133351e92554e9de"
+      "bytes": 1290312,
+      "sha256": "e8137d25e0c445955f74abe202f75e27255444d19527d1bc4ee305768fa4a49b"
     },
     "Compact/Animated/Farshot.glb": {
-      "bytes": 1598032,
-      "sha256": "787e891238ca311a9e8473da8ad0fbe7c4608d15ae90c14e03ffc43329ac8aae"
+      "bytes": 1613500,
+      "sha256": "aea941f82702fde319fba34596c457167a61292cc56bdbdd05f47148f41ce3a2"
     },
     "Compact/Animated/Frostbite.glb": {
-      "bytes": 1174416,
-      "sha256": "e648c27d07fa40e06337820cde99f8c83803a8c5ed37ee23b0738f54ea9c6012"
+      "bytes": 1175568,
+      "sha256": "c64f5ef85f57509293c3c424e9f7b4686443826f7cdb5b4b2fccf96b0dc2377f"
     },
     "Compact/Animated/Fuse.glb": {
-      "bytes": 1400960,
-      "sha256": "be8c48c0c38ef25e0ecd06869fa506e84c88e2a0455331df76b5f082879153f4"
+      "bytes": 1438400,
+      "sha256": "b00a07ea061069894df0ed7a642f3cc9120c373320f0f0ea3ca7ca88a57f42ec"
     },
     "Compact/Animated/Magnetar.glb": {
-      "bytes": 1445764,
-      "sha256": "128f1f2fb184ef854265f0714afd9772c10e35e3ffa30f5d92a86dcfc992ec28"
+      "bytes": 1487160,
+      "sha256": "140383bc70444cf5e4a98a405e4527bbaf527ad6f193f006045859f74765859a"
     },
     "Compact/Animated/Nimbus.glb": {
-      "bytes": 2247584,
-      "sha256": "61213d5c91276fc297a6562a80774de31fd2a2d988e226e9bf3a84bd5c8915be"
+      "bytes": 2164380,
+      "sha256": "5a957484a5f0eeeaf1e112d700ca0499cae9e86ef7b2f8f800aa55b2d808190c"
     },
     "Compact/Animated/NovaSeed.glb": {
       "bytes": 1445016,
       "sha256": "6459ff20072f7910b76fd2fc646025f23b0af07f12554826f061c7ea230e36af"
     },
     "Compact/Animated/OrbitalSpike.glb": {
-      "bytes": 560572,
-      "sha256": "fea75b0bb515cf4ec87d30c969f75c48d8d93cffb8b024d3b46c33d652eea512"
+      "bytes": 560632,
+      "sha256": "a3c99bd1432fa171cd5035fa8a9c8eeeb20084515f89d843acfe49b2b6290497"
     },
     "Compact/Animated/Overburn.glb": {
-      "bytes": 1275552,
-      "sha256": "b1e76b4a55d572cd0d8c23a3460a5d4f274d0e770d7fb1352eaff8f6175ffaf6"
+      "bytes": 1305516,
+      "sha256": "4cddf2a7f26592ae0d13f66b5da61bb9bce7637124abf33ab34a792fcada7fd2"
     },
     "Compact/Animated/Plague.glb": {
-      "bytes": 1398668,
-      "sha256": "2f4114f73b0513016f17d0cb14e50e0b18f90790f8f80221709d8820b62af97c"
+      "bytes": 1351760,
+      "sha256": "782e27c6474a93dc1938d23fb58919911b646e15c65d0095a0221a278c6f7fe4"
     },
     "Compact/Animated/PlasmaStorm.glb": {
       "bytes": 843152,
       "sha256": "c951954db13f4557277c2ad48490b2712b8196adcf96d6e286d86e9e5327e7f1"
     },
     "Compact/Animated/RailScout.glb": {
-      "bytes": 887604,
-      "sha256": "e524d88738a37e9fa94e8c9460746c856bc2f01c082ab924c4d6ef5dc579ce79"
+      "bytes": 912288,
+      "sha256": "2cd63be7f50620aa1a2a1c35375292e827ce913ae1ec435f126456fefeded590"
     },
     "Compact/Animated/Ronin.glb": {
-      "bytes": 1202200,
-      "sha256": "5abe048449aa3995be8cee090e7a746ae0ae55013b61ea3e8c3cc63d30670c8c"
+      "bytes": 1230236,
+      "sha256": "90ffdd22bcb0468cc2dc5ff085a31839453a1bb54cd1e44f86c4d2abe0e27bb9"
     },
     "Compact/Animated/Spectre.glb": {
-      "bytes": 1022916,
-      "sha256": "634894d2b9db2cc8908f654d4ee402607fd29f33330c3799b383c3215f4404dd"
+      "bytes": 1028196,
+      "sha256": "a22d8c8faa92224600aacbc4db2f7d71f7586e33a8ea3ded5c2657296e8beddc"
     },
     "Compact/Animated/Surge.glb": {
-      "bytes": 1541752,
-      "sha256": "5948e670d794cc336bda8c278a5a191b1a2fbed8e143c12fe09c3a53b5b424ff"
+      "bytes": 1552956,
+      "sha256": "5147dbc4491e34bcd2592469eeacf4e5abf4376aaa76b1113d254d6ab4e6c81b"
     },
     "Compact/Animated/Titan.glb": {
-      "bytes": 1019744,
-      "sha256": "1290ed7b0ed4e6a0372bc8ed6ad4a6c8b2e5be47d5abbc8899a98671df9b3be5"
+      "bytes": 1041692,
+      "sha256": "ac28324bda0b614b012ebfa8fd8c92ddc9154c43ea372c4ead853d18009337d7"
     },
     "Compact/Animated/Venom.glb": {
-      "bytes": 1153056,
-      "sha256": "4efa7685a859719c0e045d70a555c7b9ec50b2085d04e59f4606d711e6fe6b21"
+      "bytes": 1200588,
+      "sha256": "132e1299db28704850ca34657043f3cc3735c03b879c4de99290162c23c9de33"
     },
     "Compact/Animated/VoidSalvo.glb": {
-      "bytes": 435384,
-      "sha256": "da01411609ebcf8d97886aeba5f877bee7434f4d43e1d6ce54b8e2a8262d06a8"
+      "bytes": 520016,
+      "sha256": "e690ed23b2a470a499bc136945adc2622bd7a19cd95e66e6c90ab08149a4bc31"
     },
     "Compact/Animated/Vortex.glb": {
-      "bytes": 1145240,
-      "sha256": "34331666eb7347aca53c9585601a80a733c6a2e37475900ec1a3b372c9dae3a9"
+      "bytes": 1178524,
+      "sha256": "03e086578a9645487199861f024c5ac2ba3edce67ac6cfc896e9b8525a34753c"
     },
     "Compact/Chests/Common/Common.glb": {
       "bytes": 598984,
@@ -121,16 +121,16 @@
       "sha256": "24080f8402359de189efa7c290d391c565682d6d08689e52981a1621c842d2aa"
     },
     "Compact/GLB/Colossus.glb": {
-      "bytes": 1275552,
-      "sha256": "88bd100909c2981f82e18d8fc735490c480816230c9b472829f63228c5caaad7"
+      "bytes": 1275508,
+      "sha256": "fc70da8642a977233a63886e6e661d5909878d61644ef6295ab6c8e86c5caced"
     },
     "Compact/GLB/QuantumCore.glb": {
-      "bytes": 1008400,
-      "sha256": "014a9a260e0467f57166a47866ae149788c7f95a5751923a329b7c5431c52c65"
+      "bytes": 1010224,
+      "sha256": "c57e4af58a06585a8fce54ff4970cfc2a19ec209222a9b1ab2de8ba3a87e71f9"
     },
     "Compact/GLB/SentinelTurret.glb": {
-      "bytes": 366020,
-      "sha256": "77e3279d152107e57b623601407ae274d7d93bc8369ab2ffbc2565f0311c9a03"
+      "bytes": 368072,
+      "sha256": "121cfaf599ad0cf2df434e9a054d2d261301beef40724eca3909c0fef2079fae"
     },
     "Compact/GLB/Voidwatch.glb": {
       "bytes": 440748,
@@ -141,24 +141,44 @@
       "sha256": "49a6bd89b65b9130daef9c0ae7830a2d6e91376441423da813be838741f0b414"
     },
     "Compact/Meshy/Citadel.glb": {
-      "bytes": 778816,
-      "sha256": "add8296c87368d95a32280c1b74bd66d05151bc5c9b7813a562ab9eaf1f7418a"
+      "bytes": 875552,
+      "sha256": "993ed05d9419ffd81484d16baa1ba33ba74629c38c434882748b88af46c0b506"
     },
     "Compact/Meshy/Voidwatch.glb": {
-      "bytes": 706864,
-      "sha256": "4ea1e92d268dfbfc91de199e8568322ffe0cf68533779db4e662f00bacf62319"
+      "bytes": 743884,
+      "sha256": "4465d6953db07c2b156294bd14dc3f2dbb71e367bde10e553418b8023b93e961"
     },
     "Compact/Meshy/arena-arcane-crystal.glb": {
       "bytes": 1532676,
       "sha256": "fe5cef389907a933ab8cbb0c09b340d267615dc9d9eaa0bbe269515e5880baf7"
     },
+    "Compact/Meshy/arena-cryostation.glb": {
+      "bytes": 2226480,
+      "sha256": "29c2641e14d466eac5fed841f2651c04c4496daf28a2642eca6fd3e1dd033e32"
+    },
     "Compact/Meshy/arena-desert-industrial.glb": {
       "bytes": 3080488,
       "sha256": "51c191e25e539a2046fe8c6dacf1609f9cec16ace32660d47c850cf0ca5bfdd8"
     },
+    "Compact/Meshy/arena-ember-foundry.glb": {
+      "bytes": 1674808,
+      "sha256": "5f26afb5bc3bb3352c48faa1f7038aa08e643d94c88b0c12b63e647d85ac8d3d"
+    },
     "Compact/Meshy/arena-frozen-outpost.glb": {
       "bytes": 3582064,
       "sha256": "4a9f06739cdd7a3a833a99039958fed6dac27da20d6b0d2ce0d2077372dd2097"
+    },
+    "Compact/Meshy/arena-prism-sanctum.glb": {
+      "bytes": 1165924,
+      "sha256": "6b932e0a4623eba3d8f00da1ce3ebfc0d240c7770ccb55756db32a16f715815a"
+    },
+    "Compact/Meshy/arena-rustbelt-junction.glb": {
+      "bytes": 2647300,
+      "sha256": "f5628e81d8cff4cd285f883415b852fe2e6d6711a2bd0b63af39f3a38e009c71"
+    },
+    "Compact/Meshy/arena-verdant-nexus.glb": {
+      "bytes": 2752252,
+      "sha256": "9e8a7717c29b8693fa79cf10c4fe11414910c96ea22caf9a2c5ea85aaec73b2e"
     }
   },
   "format": 1
