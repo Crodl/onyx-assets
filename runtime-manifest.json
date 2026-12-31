@@ -1,13 +1,13 @@
 {
-  "version": "runtime-c66bbaf2189530b4b2a3db7bff4fec5639f43cce5d079a37494c04741a6ee1f8",
+  "version": "runtime-adb43417dd8247d73faa79f4486b0348d8f53e8b0b64ef9257b463d23ac2cfc7",
   "assets": {
-    "Runtime/Clash/clash-3055434707e8db89d4f0b55415c6b3c423e3883a6a5789f91ab8c7601dfa876e.js": {
-      "bytes": 2404372,
-      "sha256": "3055434707e8db89d4f0b55415c6b3c423e3883a6a5789f91ab8c7601dfa876e"
+    "Runtime/Clash/clash-18e44d8002df05c1dd5ad6dedb223621b570a9051a4ff8a5ddbbb065b21daefc.css": {
+      "bytes": 321903,
+      "sha256": "18e44d8002df05c1dd5ad6dedb223621b570a9051a4ff8a5ddbbb065b21daefc"
     },
-    "Runtime/Clash/clash-bb37ee098934bd169d6032ca3339d3c34d23c2fe787b2a0eb8a34f1d292eeab2.css": {
-      "bytes": 321659,
-      "sha256": "bb37ee098934bd169d6032ca3339d3c34d23c2fe787b2a0eb8a34f1d292eeab2"
+    "Runtime/Clash/clash-de37c5940d35488170ea0686e1667a977c1c633142685f838d9cd61bce139f1a.js": {
+      "bytes": 2449855,
+      "sha256": "de37c5940d35488170ea0686e1667a977c1c633142685f838d9cd61bce139f1a"
     }
   }
 }
