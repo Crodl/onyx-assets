@@ -480,6 +480,26 @@
       "bytes": 966795,
       "sha256": "47ff6d5c7b7ebe55c998aeff613cb0e0113f7e59bde87ccb275ea625b75afbe6"
     },
+    "Images/GameRoom/brand/clash/boombot.webp": {
+      "bytes": 92196,
+      "sha256": "f9b21981ef2763df9e96501a69295f219110ab409ff3925b08fae365b97a550e"
+    },
+    "Images/GameRoom/brand/clash/bulwark.webp": {
+      "bytes": 118494,
+      "sha256": "627f53f4fdd36915a1967c7569ef3bfc9828d13f2bb876786dc542faa9416b9b"
+    },
+    "Images/GameRoom/brand/clash/cryo.webp": {
+      "bytes": 135704,
+      "sha256": "b7e91e8accef6cec418f136d6cbe953c3c39d8e717042dbdc86af0867b59f5b1"
+    },
+    "Images/GameRoom/brand/clash/island.webp": {
+      "bytes": 96872,
+      "sha256": "6d2f82287f84bdad6f890e0ca97303cd58e52daadd90f625285d44291c6886f1"
+    },
+    "Images/GameRoom/brand/clash/titan.webp": {
+      "bytes": 123846,
+      "sha256": "04904b17599f2195229a28e1b809e719c8bcb0c87892e2a5d906a0649de92b20"
+    },
     "Images/GameRoom/brand/game-covers/air-hockey.webp": {
       "bytes": 52400,
       "sha256": "ce4bfd43a347a3eb20f067bf953c7227bf259032be549570e33ad00e447028fb"
@@ -2173,8 +2193,8 @@
       "sha256": "45842f45944dae7a1ecc45863e294007e22a2c42894b126065b3f9fd88324f1a"
     },
     "Images/GameRoom/games/word-bomb-burst.webp": {
-      "bytes": 2127158,
-      "sha256": "fe3a4674de267bfb6895d3555f0c42df43e1ad2068cc783cb39212e3f6180a23"
+      "bytes": 767700,
+      "sha256": "06197274da9bc057ba6456333d3280fa2cb87763f212305d56d6f78c983d18f4"
     },
     "Images/GameRoom/games/word-bomb-idle.webp": {
       "bytes": 51328,

@@ -92,6 +92,106 @@
       "bytes": 1178524,
       "sha256": "03e086578a9645487199861f024c5ac2ba3edce67ac6cfc896e9b8525a34753c"
     },
+    "Compact/Battle/Animated/Bastion.glb": {
+      "bytes": 260608,
+      "sha256": "17ce489a22b52186e1220b4decee3e7e1e6956d35a50141ca7050fd9b78d4a01"
+    },
+    "Compact/Battle/Animated/BoomBot.glb": {
+      "bytes": 440200,
+      "sha256": "d230b37d9b8d0d74e94d3a106eece5ee654d513125ad2a4848469f8a92ecafd6"
+    },
+    "Compact/Battle/Animated/Bulwark.glb": {
+      "bytes": 367968,
+      "sha256": "d2e4056412d65753f753ba06035a38a33af9504da3bd87b9eea818f40e575379"
+    },
+    "Compact/Battle/Animated/Cinder.glb": {
+      "bytes": 660576,
+      "sha256": "c4ee74f87f99073d14064392cfeb71a338bbc38044f7ccbd92c30facaab5c8b1"
+    },
+    "Compact/Battle/Animated/Cryo.glb": {
+      "bytes": 474620,
+      "sha256": "0cf2ea98ec22758beb150223fb4a064eca37209b07648d5cec29938075edc8eb"
+    },
+    "Compact/Battle/Animated/Farshot.glb": {
+      "bytes": 419204,
+      "sha256": "691a72c781d010d4570145634db74eadaca911253d62db1c9b4bf0e96d029800"
+    },
+    "Compact/Battle/Animated/Frostbite.glb": {
+      "bytes": 428940,
+      "sha256": "f22194470353df212b90421f4851b7ef17c083dfa52b1f37545d7df7ec9997ec"
+    },
+    "Compact/Battle/Animated/Fuse.glb": {
+      "bytes": 491400,
+      "sha256": "39cbde5429444e315dab81afc4d4e6bf01e63eaab05f29269bdd43161017cc58"
+    },
+    "Compact/Battle/Animated/Magnetar.glb": {
+      "bytes": 625116,
+      "sha256": "31a45e527bc6dacddfaaf4661533e7f7e74cbe9744fb30c5ad8d7598899c6c1b"
+    },
+    "Compact/Battle/Animated/Nimbus.glb": {
+      "bytes": 492888,
+      "sha256": "60dd3cc82d7d732616d3463a841ed6d0733407b8de90af1eca138d96a0bbd1bb"
+    },
+    "Compact/Battle/Animated/NovaSeed.glb": {
+      "bytes": 227472,
+      "sha256": "1a50c354ecf1c9dfd70e8cce440213c7ee0db801a0d780e3a5aefc79bf2b5f48"
+    },
+    "Compact/Battle/Animated/OrbitalSpike.glb": {
+      "bytes": 321200,
+      "sha256": "5cc2483f60abfe28686e390ad58d533a010339d579a1638e3d5e38741707a6f2"
+    },
+    "Compact/Battle/Animated/Overburn.glb": {
+      "bytes": 465388,
+      "sha256": "0cb644a840bf44563d4c209cb58559e49e2598110dd2fb7a7f6aefef5d6c241a"
+    },
+    "Compact/Battle/Animated/Plague.glb": {
+      "bytes": 485260,
+      "sha256": "cbce087be40becfd70ae6292b31a4db30c03802318130f1772b399f58059f7f9"
+    },
+    "Compact/Battle/Animated/PlasmaStorm.glb": {
+      "bytes": 301876,
+      "sha256": "003b52be2ecaec8442226b8a1db83adc7da07834ff6c5a0587073fdac6fa70ed"
+    },
+    "Compact/Battle/Animated/RailScout.glb": {
+      "bytes": 265584,
+      "sha256": "025ad76a9fbdf522c69d4d65933d9f61ee6ea4b952b3b498711555554162d2f9"
+    },
+    "Compact/Battle/Animated/Ronin.glb": {
+      "bytes": 453560,
+      "sha256": "4298bc814b39b3a61bfe150596fa62adf8af73d7245ff4eb48a83121019be45a"
+    },
+    "Compact/Battle/Animated/Spectre.glb": {
+      "bytes": 393812,
+      "sha256": "6a6bd38931afd264416f270c48f42db54524451ba97098ac69b74e2b5b4af564"
+    },
+    "Compact/Battle/Animated/Surge.glb": {
+      "bytes": 617136,
+      "sha256": "addde3b386eb3c6e3539d04a7f5cbe7fd8c7ba2ecf3724a458886792c8f2ee76"
+    },
+    "Compact/Battle/Animated/Titan.glb": {
+      "bytes": 379028,
+      "sha256": "bd3efee0eb2610d0b61e5b2ee99690dd32aad5371226d9a2bbe71dc570644dc5"
+    },
+    "Compact/Battle/Animated/Venom.glb": {
+      "bytes": 480016,
+      "sha256": "394d0955b1f5dca2dd0b37b7d30ffc992d4f99723ae6b17e0f4350dcafaaad2b"
+    },
+    "Compact/Battle/Animated/VoidSalvo.glb": {
+      "bytes": 232620,
+      "sha256": "05d8fde255ede017091c5e42da07f03e2990645c15d079eca7e3b3d5c211991c"
+    },
+    "Compact/Battle/Animated/Vortex.glb": {
+      "bytes": 490428,
+      "sha256": "18609478de1f2f984a8d636597ac6b3176e22fe5fc66819547d99ee517699102"
+    },
+    "Compact/Battle/Meshy/Citadel.glb": {
+      "bytes": 617548,
+      "sha256": "d5fde16807f706a0c2a7dffe74893fc11313a00508e2f280002595f4e046c103"
+    },
+    "Compact/Battle/Meshy/Voidwatch.glb": {
+      "bytes": 514604,
+      "sha256": "2ce78155483722c0f08b4d5d0204ab326a27e82b93c531c0e35391818a7a4e4a"
+    },
     "Compact/Chests/Common/Common.glb": {
       "bytes": 598984,
       "sha256": "c7d752ff562a7a31c1d57176eb075bbf65b48969d4587243ab1b1ceb7d8b0bdf"
