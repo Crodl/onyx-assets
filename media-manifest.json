@@ -1,4 +1,6 @@
 {
+  "format": 1,
+  "version": "media-fec93bbd5f475acf7dbf5a838df48495fe8bed8109515bdc0bc76ec2957405bc",
   "assets": {
     "Media/GameRoom/brand/spotlight/air-hockey-clean.mp4": {
       "bytes": 358001,
@@ -97,78 +99,76 @@
       "sha256": "6407fe208247c967fb3a7c85e606131b926d77f2b441cdda7c2fbe7b90a96daf"
     },
     "Media/GameRoom/games/blackjack-chip-1.glb": {
-      "bytes": 221660,
-      "sha256": "24b34d22cb74a35be8604033b0e083bc46f71e8cf2a73e88dfb1d46757a591aa"
+      "bytes": 68092,
+      "sha256": "df2b945879f0c77e67399b46813b97aa19d561a77b5b7e3031c59a0df433d04a"
     },
     "Media/GameRoom/games/blackjack-chip-10.glb": {
-      "bytes": 233976,
-      "sha256": "1842d25c3bb2df2d489d70f5c57b727f27a076855272bd8d3d69cd21a8c6108c"
+      "bytes": 71056,
+      "sha256": "1bad74800e93fe3031f64f4f588535fd9735fe58d6ffe7ac01811daab496e27d"
     },
     "Media/GameRoom/games/blackjack-chip-100.glb": {
-      "bytes": 246268,
-      "sha256": "14a159b73f13339949b0f4550641248afe629fa670e284b19d3eef1303944178"
+      "bytes": 73996,
+      "sha256": "dab03816ab64180b61b5c70d71122e50fd53a37f4c4559e3c59bc351db7a5df8"
     },
     "Media/GameRoom/games/blackjack-chip-25.glb": {
-      "bytes": 239664,
-      "sha256": "8537216613779d14b936e2364a6582e6f990e217c1be1b406473229d8ec35443"
+      "bytes": 72472,
+      "sha256": "3b6f33dd4c2a9669e7f51705197b96d691df870f80eae1b2aebdadf1118cf8f2"
     },
     "Media/GameRoom/games/blackjack-chip-5.glb": {
-      "bytes": 228676,
-      "sha256": "d9322bd61444b853d96a84f66a6657cd7ec5c76cc75157c0a4590ad129a07103"
+      "bytes": 69840,
+      "sha256": "7b4f9d048371cdb1bdde2726077cc5d8b7134b8e7bec8c2f7a6fa7a591450b82"
     },
     "Media/GameRoom/games/blackjack-chip-500.glb": {
-      "bytes": 253260,
-      "sha256": "2f119035b6fc610a1ba4ab543219cdadcd072ad038e8b6e53b9b9a9f03cc5ea2"
+      "bytes": 75728,
+      "sha256": "bed91199842ea5a83b20b9489acf70f8d111aa8300225250df8c8367b0dd6007"
     },
     "Media/GameRoom/games/blackjack-cut.glb": {
-      "bytes": 41876,
-      "sha256": "827730f9ce6dc0fc084a1706e0ee5e4b5341009edf16b71e625949cf377b19e7"
+      "bytes": 10684,
+      "sha256": "dd17f7d74936cb2f897e70c021b9d279af207ae0ef2eb4c0a31a4a8530ea2063"
     },
     "Media/GameRoom/games/blackjack-deck.glb": {
-      "bytes": 6190408,
-      "sha256": "46731b3f6c79e494d44594cf19fa6a94e0c1c62eff41a4c1304793d0321ed324"
+      "bytes": 1111468,
+      "sha256": "2c035dd9992cec9f3661e105a331eb407815468d13e663227ce0f2243538e3f1"
     },
     "Media/GameRoom/games/blackjack-scene.glb": {
-      "bytes": 4195104,
-      "sha256": "37b2447cdde0804cbdc6b9d1032172112dff0267338fead2852e2388d8e69a1f"
+      "bytes": 1392580,
+      "sha256": "49a5f61e397fa7ca88c26247d0c64708648cc2d745de2ad33ed34a9c9d7b2245"
     },
     "Media/GameRoom/games/blackjack-tray.glb": {
-      "bytes": 1906044,
-      "sha256": "c6605bd5a199980360b406222bb47d8e04d2cc001d55c1d0c2b5e9624d84d231"
+      "bytes": 193200,
+      "sha256": "352017943bdd0ad6f36257f0464726e18d83c7428cdb8b609298f3ee8b903858"
     },
     "Media/GameRoom/games/roulette-chip-1.glb": {
-      "bytes": 181224,
-      "sha256": "7c8d8733209efe339dcdb356ddb338dad2ce83ecb49d382aa7051101966db7e0"
+      "bytes": 80604,
+      "sha256": "a6320683736b89e17015ebb3b474f8ad3c063584315448886097c193979d7d1b"
     },
     "Media/GameRoom/games/roulette-chip-10.glb": {
-      "bytes": 193736,
-      "sha256": "c238c022f4047c70626b1c73a6e4cb63930e8526ff1a93204eacfbd0cf8b1a43"
+      "bytes": 83724,
+      "sha256": "4e8ae1c1bd321335ce97aecbe61ed738bc30ad540763c73c87b2f7926c8338a7"
     },
     "Media/GameRoom/games/roulette-chip-100.glb": {
-      "bytes": 206028,
-      "sha256": "99ddc83dba118845c32715407976068ce8ab2ecc1c51eb06a328b3e0a6b7bd1d"
+      "bytes": 86608,
+      "sha256": "0365344545b8da932e6304c25f80fa504b38654badb3cecf9646672945120863"
     },
     "Media/GameRoom/games/roulette-chip-25.glb": {
-      "bytes": 199424,
-      "sha256": "eb02d168a81ba22765cc757d65ee6d9eb3ccc63a635679cc6a776c4050e663f9"
+      "bytes": 85132,
+      "sha256": "65164a562713d886d010ec5ea3b134a2b000f4f81b663b8da5340bf04efabf01"
     },
     "Media/GameRoom/games/roulette-chip-5.glb": {
-      "bytes": 188428,
-      "sha256": "fa61d6d7e01ec20300d1b3ed4fbdb19c9fdb83c3c95a521a6d5d52509efb8e7a"
+      "bytes": 82504,
+      "sha256": "1e84be7076a52fea54831039fc3b057593e286e8e5c56f07c8686fab6dd58dcf"
     },
     "Media/GameRoom/games/roulette-chip-500.glb": {
-      "bytes": 213024,
-      "sha256": "8546418aa6a0b1b181bfe4352a8cc1da4fad2a6e2cd96aca9908e133487df344"
+      "bytes": 88312,
+      "sha256": "770e21dc4ac3019b889d12b028825bc73baf6a21a92a825a7e11a63b4c9f1b94"
     },
     "Media/GameRoom/games/roulette-table.glb": {
-      "bytes": 2929168,
-      "sha256": "b877d4fc522e996acbc93a3f2c96641a44f8c5fadb63f80c5545df48ca60fee9"
+      "bytes": 1102948,
+      "sha256": "909f85a9d5b2c63c4a8347579cf89d19fbfaca8ac6b240bf4fa84e9421e3766a"
     },
     "Media/GameRoom/games/roulette-wheel.glb": {
-      "bytes": 5635600,
-      "sha256": "891239bd56a947f419fe5418c42d2911e1c47f5c2c332e60df038a268e12e8ad"
+      "bytes": 1900560,
+      "sha256": "1934fe6828335a43594b11707d8de3af90179251c9d4fab49e9076ad9700dea2"
     }
-  },
-  "format": 1,
-  "version": "media-23fb74527f01528f8d4695cc0cfb99ae0a454b61cf9f2764db2a83226aefa71b"
+  }
 }
