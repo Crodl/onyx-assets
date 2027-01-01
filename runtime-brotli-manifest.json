@@ -18,6 +18,24 @@
           "sha256": "b471f82d29809c843b610d0d23f7ade4a16a646c55455e211e6a375797d3a3e7"
         }
       }
+    },
+    "runtime-34a7e818efc7ba3921c503fa5f529bc8a291bd0d516434c28603555a90d4b99c": {
+      "Runtime/Clash/clash-089630431b358b4416410e37d44e0637b80e78e5fe19c73d45e9a5749033a6e5.css.br": {
+        "bytes": 200156,
+        "sha256": "e1e5e4feb28171ce994b8d7e82ab347defe7b3f1253a98f8023a77c9ca035525",
+        "uncompressed": {
+          "bytes": 322782,
+          "sha256": "089630431b358b4416410e37d44e0637b80e78e5fe19c73d45e9a5749033a6e5"
+        }
+      },
+      "Runtime/Clash/clash-12c2a594bc2bdf2ecd7c0e3ae5f715fc59cd7a5803fa6d24a2840f5cff5a1405.js.br": {
+        "bytes": 683997,
+        "sha256": "c8e32f3505ca29a5620b856807efb1a173f4e23d32fd121f23a7e45899035f66",
+        "uncompressed": {
+          "bytes": 2465730,
+          "sha256": "12c2a594bc2bdf2ecd7c0e3ae5f715fc59cd7a5803fa6d24a2840f5cff5a1405"
+        }
+      }
     }
   }
 }
