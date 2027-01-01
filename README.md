@@ -9,3 +9,14 @@ source art, editable masters, credentials and player content are excluded.
 
 The Media/ tree contains approved game-ready models and silent spotlight videos.
 Runtime/Clash contains compiled public-client JS/CSS only, governed by the separate [runtime notice](RUNTIME_LICENSE.md); not editable source, server code or source maps.
+
+### Precompressed Clash runtime companions
+
+`RuntimeBrotli/<runtime-version>/Runtime/Clash/` retains the exact public
+Brotli companions for the corresponding hashed JavaScript and CSS. The
+`runtime-brotli-manifest.json` records both compressed and original hashes
+and sizes. When publishing the complete Pages tree, preserve these immutable
+companions at `/<runtime-version>/Runtime/Clash/<hashed-file>.br`, in addition
+to the original two runtime files and every older snapshot. Verify identity
+bytes and decompression back to the original before serving. Normal .js and
+.css URLs retain their existing content types and immutable/CORS headers.

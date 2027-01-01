@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "versions": {
+    "runtime-01bd5c809eb8299da4db9521d47596259aea4755cfc16ce127151765be6f1c8b": {
+      "Runtime/Clash/clash-95e0994c18a8e59956eb3ca10ab6f9389c0fa700979acca46036d226592ab190.js.br": {
+        "bytes": 683523,
+        "sha256": "15cd223f72d0f910275da57f829c3fe2e4baf65546b87a0f6a8a53445c7bb0d3",
+        "uncompressed": {
+          "bytes": 2463123,
+          "sha256": "95e0994c18a8e59956eb3ca10ab6f9389c0fa700979acca46036d226592ab190"
+        }
+      },
+      "Runtime/Clash/clash-b471f82d29809c843b610d0d23f7ade4a16a646c55455e211e6a375797d3a3e7.css.br": {
+        "bytes": 199962,
+        "sha256": "f26ebaa30ac689de84c15db272c40dd5ed35be65d6a15297395f98dc54624c4f",
+        "uncompressed": {
+          "bytes": 322051,
+          "sha256": "b471f82d29809c843b610d0d23f7ade4a16a646c55455e211e6a375797d3a3e7"
+        }
+      }
+    }
+  }
+}
