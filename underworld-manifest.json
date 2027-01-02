@@ -1,0 +1,982 @@
+{
+  "format": 1,
+  "version": "underworld-9fb9f7a9ce138a75654e191103bd30d13f45f7f7f6d283b74839b7f76272005f",
+  "assets": {
+    "Underworld/art/big-barge.webp": {
+      "bytes": 51168,
+      "sha256": "66c4932ebc27279a23847e111e3c5e919e3f25c5b3ebebfe4f887e0c0c2b6f06"
+    },
+    "Underworld/art/big-tunnel.webp": {
+      "bytes": 57126,
+      "sha256": "f05b861efe0ca8ab6e8bed3c5cf4ea889c7364bb62b5e80471cfabb09d9cf26a"
+    },
+    "Underworld/art/big-vault.webp": {
+      "bytes": 32476,
+      "sha256": "4d9a6e7c3fb00d514dd48222e1317f8fe9076b897b44e3d6a17c6ed5fe39b16b"
+    },
+    "Underworld/art/boost-coffee.webp": {
+      "bytes": 3986,
+      "sha256": "8bd65d0d458b60e4b3340ee7dec8a9bec60e3bfd4fcec04db757dbf2fb7510ef"
+    },
+    "Underworld/art/boost-coin.webp": {
+      "bytes": 7388,
+      "sha256": "228421835afe6102168de9651c002d581f1d3838eafcbc439f5f307d7d92fa47"
+    },
+    "Underworld/art/boost-cup.webp": {
+      "bytes": 4238,
+      "sha256": "fe9f00be6eadea11341d45c95f54ac83b6340c0cb279a3067678ea9a9e526dea"
+    },
+    "Underworld/art/boost-doorman.webp": {
+      "bytes": 3142,
+      "sha256": "005dcc6ec428e2c5a58784ac27e9901c9406fcb42e68d038ad4788aba4faf223"
+    },
+    "Underworld/art/boost-envelope.webp": {
+      "bytes": 4796,
+      "sha256": "bd8372624314a79a2ec2455992e4ee049dd40c2db04f1652cc06a803130adc10"
+    },
+    "Underworld/art/boost-letter.webp": {
+      "bytes": 2730,
+      "sha256": "8f5a8d1805c2a7cc61180dc4f22e161b65c43e63e3194aaa4d78d5b00cc38551"
+    },
+    "Underworld/art/build-auctioneer.webp": {
+      "bytes": 12088,
+      "sha256": "5fc3e74861d543882d0a116481c78e0d7e248ae4e7dba4e9c3ba84c29bba2749"
+    },
+    "Underworld/art/build-caged.webp": {
+      "bytes": 27698,
+      "sha256": "81e8563cafa71a0d04fbf01dbd7669eff7c822520cef69583ddc3220ee7e0d5a"
+    },
+    "Underworld/art/build-curator.webp": {
+      "bytes": 18796,
+      "sha256": "e4c418002e9bd48021c434deeda7418d1d605e48dfd54c302b889d5011daab23"
+    },
+    "Underworld/art/build-curtain.webp": {
+      "bytes": 19078,
+      "sha256": "11785b8ae696ad5bb74d48a3859cf7f217a1070939663ed612411f69d80358d2"
+    },
+    "Underworld/art/build-default.webp": {
+      "bytes": 11478,
+      "sha256": "364aa6e7d6886ea136710ae2c0af83e3c5c7b30bac367172f8254ea82f086cf8"
+    },
+    "Underworld/art/build-encore.webp": {
+      "bytes": 9862,
+      "sha256": "1b17245ccd9d3af817c9726a40f1b71c1eedbe03d98f0368b3f9d939f23a296f"
+    },
+    "Underworld/art/build-envoy.webp": {
+      "bytes": 9470,
+      "sha256": "7ec02d9fe784e37f0ea2c22667d35e75a19c66f8ffdfa9916404feeda2736c48"
+    },
+    "Underworld/art/build-finalword.webp": {
+      "bytes": 35756,
+      "sha256": "049b4b6eaefcfab2f173919a7e27c2fa17e94492385762b8f9643dc94d1b03a5"
+    },
+    "Underworld/art/build-gaff.webp": {
+      "bytes": 4416,
+      "sha256": "692d47aab1555dd4dc54f1cf4bf1bd7e1c7d8066e88150d1fddd136dd5c60790"
+    },
+    "Underworld/art/build-gilded.webp": {
+      "bytes": 14016,
+      "sha256": "fdcf2512879cefc859b242ff92c48bf328c214e25b12e038d26dbf80f54b31d8"
+    },
+    "Underworld/art/build-harbour.webp": {
+      "bytes": 6386,
+      "sha256": "cd3180bdc7c9fd74cb64450cafe9a27fb3ddd7148e3a12dcd5282d819c9ae85a"
+    },
+    "Underworld/art/build-hilltop.webp": {
+      "bytes": 26002,
+      "sha256": "ffc137aa8a35442461e9219c8a9082a6f23c33ccafbd2931080d70144a69608c"
+    },
+    "Underworld/art/build-lastparade.webp": {
+      "bytes": 14098,
+      "sha256": "f6312818cab18a7682eadec66e56cdb3db13403780cb0cd2dc71d87dff17ca3f"
+    },
+    "Underworld/art/build-ledgerman.webp": {
+      "bytes": 8690,
+      "sha256": "94a90875f09a57ea8c2c27f6d197a8f379a1a77335d75e434150acacaa080ab9"
+    },
+    "Underworld/art/build-longbar.webp": {
+      "bytes": 4392,
+      "sha256": "48998b69f910fcecbe8754b207ad74d93a21dbda9dad490fc8846807a87eeae8"
+    },
+    "Underworld/art/build-longnight.webp": {
+      "bytes": 16176,
+      "sha256": "9e0a623cc28794a912dd1301a504e2cf0166215fe942db51b750baf6d1ae42e4"
+    },
+    "Underworld/art/build-lot90.webp": {
+      "bytes": 12544,
+      "sha256": "64e8c01a97f8197b892639b54e03db3128e89c5ab5d23389002929ba0a220f7d"
+    },
+    "Underworld/art/build-night.webp": {
+      "bytes": 15684,
+      "sha256": "139c8c339a08883a290bd2d2c843758e5d0191ffe5ec12ee041c60179c9a8548"
+    },
+    "Underworld/art/build-nightjar.webp": {
+      "bytes": 17126,
+      "sha256": "81fc24f1e5880024cb996f31785a5835270e727db17619d857edf9fb84894070"
+    },
+    "Underworld/art/build-quarter.webp": {
+      "bytes": 21832,
+      "sha256": "fa850f7c9ffae4d1bb1ed2cb4a426853c984059c56a55d59ef213aa3cf761e86"
+    },
+    "Underworld/art/build-quartet.webp": {
+      "bytes": 14186,
+      "sha256": "6ef0905a4c45a5afdfbc82786ccfb2feb722fb404f6b1bc9a9adab77ef9a3385"
+    },
+    "Underworld/art/build-reserve.webp": {
+      "bytes": 21942,
+      "sha256": "f6601994470c8407abf447011206f16cfac90532f49f75c2b2ac9f30d4cda6c8"
+    },
+    "Underworld/art/build-riveted.webp": {
+      "bytes": 10072,
+      "sha256": "66f11a81e177b12625763b14d6e477402dd61e916382cc88d02285519b87faf1"
+    },
+    "Underworld/art/build-seconds.webp": {
+      "bytes": 24492,
+      "sha256": "f31111018038b69d351c982b54f4f809f664221f17e855ccc87de0f040b4a4dc"
+    },
+    "Underworld/art/build-stall.webp": {
+      "bytes": 11446,
+      "sha256": "6bcbb1ed55ae6d6ddd40172415c5a8774efae53848ae8377e93caf88fc0bda90"
+    },
+    "Underworld/art/build-strongbox.webp": {
+      "bytes": 20328,
+      "sha256": "0cb70c5236a8f129b9fe174d993e9f0d796f893a4deca3b032e045cf1547d214"
+    },
+    "Underworld/art/build-teller.webp": {
+      "bytes": 13350,
+      "sha256": "99bd6aad6ba1a081ad16e83cc7eb0e96888d7a6ead8a9d7cdf540052e336e900"
+    },
+    "Underworld/art/build-tram.webp": {
+      "bytes": 8006,
+      "sha256": "27a402b7ad4fd2ee456e0b7eae9ec28da3f37c95f62cb8cab428449104ea9205"
+    },
+    "Underworld/art/build-velvetsuit.webp": {
+      "bytes": 8142,
+      "sha256": "90e7c04f5bbdda2750cd2cc2710a0c5a20eeaa389ca2050ff90846540195352f"
+    },
+    "Underworld/art/build-walker.webp": {
+      "bytes": 14474,
+      "sha256": "60d90ba140ce6e5b804671b27fe071eb0af727a596243cf14e1a20ae9567e328"
+    },
+    "Underworld/art/card-0.webp": {
+      "bytes": 28050,
+      "sha256": "d3bc0b92d52e71a769d5e931fd8807262607376b8fed3d5cacc514b475cba63b"
+    },
+    "Underworld/art/card-1.webp": {
+      "bytes": 21684,
+      "sha256": "773869eed72fbe537978552a331542f634aee1f895e439a8d9b8c6464e971775"
+    },
+    "Underworld/art/card-2.webp": {
+      "bytes": 19406,
+      "sha256": "40df7301ab5125b85c8f487caee5f4f3633128afbb8883f40703aa9da7abbb58"
+    },
+    "Underworld/art/card-3.webp": {
+      "bytes": 17878,
+      "sha256": "c4791d0506cc272c0c9dc7179156fa7d38f6158f05293372f65fdc70e5a6886b"
+    },
+    "Underworld/art/card-4.webp": {
+      "bytes": 20544,
+      "sha256": "a5574c4be8ad3182cb3712fa4b2bbda89e7e4d8338da094de2d1f8132d064390"
+    },
+    "Underworld/art/card-5.webp": {
+      "bytes": 21942,
+      "sha256": "9f18cee8e9487b106d7c142e02d1bff45513a475ade20174467cf65bfa4a72d8"
+    },
+    "Underworld/art/city.webp": {
+      "bytes": 192044,
+      "sha256": "acb4de624052ba391591f8b8f28426a6865ac387ab7ace4454f942dfd32a5b5e"
+    },
+    "Underworld/art/crest-0.webp": {
+      "bytes": 4358,
+      "sha256": "f77f91f8168ce4d51cff5d8b1cb50ec1733e08dfab69ad7195eaf13fe5df0b88"
+    },
+    "Underworld/art/crest-1.webp": {
+      "bytes": 4214,
+      "sha256": "65e15b80099a517b511580919fdbeb6acd2a4df10a718ec10506a00524fd86c2"
+    },
+    "Underworld/art/crest-10.webp": {
+      "bytes": 4642,
+      "sha256": "9798fe116e0a77925d5f6cb9fabaee1cbf7ca0791176b5013b7ae67063b8609e"
+    },
+    "Underworld/art/crest-11.webp": {
+      "bytes": 4264,
+      "sha256": "13dc84f76351fd6eec78cf56e3d0dca9555f32a5c7019f5722c8e1934af4fef4"
+    },
+    "Underworld/art/crest-12.webp": {
+      "bytes": 7194,
+      "sha256": "e249a3774f71f5812e8384c9509bfb1e4f2a8124047121dcbd58877b9d460e70"
+    },
+    "Underworld/art/crest-13.webp": {
+      "bytes": 6988,
+      "sha256": "6a3045b966840dadc3f5b7e293debfdf8ddaaa1de459b38e4da45d094cd47b26"
+    },
+    "Underworld/art/crest-14.webp": {
+      "bytes": 6446,
+      "sha256": "ea0144e2c18ebfb0d93aca50e9eda841ea9ded3fec66445a176305d7230f871c"
+    },
+    "Underworld/art/crest-15.webp": {
+      "bytes": 5870,
+      "sha256": "3baae49a1646f86bd08de5acf7045115204629f800f0a171f5d3462ad5d108c3"
+    },
+    "Underworld/art/crest-16.webp": {
+      "bytes": 5800,
+      "sha256": "f6e7d4cc4ef6c047755e6e8d646183a49a50639235be6e2a26db6d6e78019d1a"
+    },
+    "Underworld/art/crest-17.webp": {
+      "bytes": 6424,
+      "sha256": "b263e347a3efd291312c00baadcd96f5d4e325df1367310f30fe8104d5941a35"
+    },
+    "Underworld/art/crest-2.webp": {
+      "bytes": 4716,
+      "sha256": "bdf2fff37d1cd2a5d6cb89f2cffa4839428ac5341315f3e7e80a05c2340ba7c7"
+    },
+    "Underworld/art/crest-3.webp": {
+      "bytes": 4234,
+      "sha256": "82bfdd20856fb35267da0d20f6410222f3099d68f063bca0673e7a98797cdd2c"
+    },
+    "Underworld/art/crest-4.webp": {
+      "bytes": 4068,
+      "sha256": "3636ed56a3f61811870caeb0bed2bcf7b802435e88c206cd753163b75ae19916"
+    },
+    "Underworld/art/crest-5.webp": {
+      "bytes": 4646,
+      "sha256": "c6b95abc024e695064372d677941509817e782f11b9edf8102675a8d377a6605"
+    },
+    "Underworld/art/crest-6.webp": {
+      "bytes": 4202,
+      "sha256": "f2a5c62c38646d03b86a2fd9d3ce47187b4e64ed727966adda7fb3e74666bb28"
+    },
+    "Underworld/art/crest-7.webp": {
+      "bytes": 4760,
+      "sha256": "36523a9b6ee4b5d581965d8b61917c77c7d78a21fa89f831d21c3cbeb3397ae1"
+    },
+    "Underworld/art/crest-8.webp": {
+      "bytes": 3696,
+      "sha256": "05cd240f309b81efed33197fdcf21462a6d2488b0d14f88b8349b0f881ebd994"
+    },
+    "Underworld/art/crest-9.webp": {
+      "bytes": 4072,
+      "sha256": "86244e75071c8c67495c2a275e3436811ccf9105d08dd003eb782a2538287230"
+    },
+    "Underworld/art/docks.webp": {
+      "bytes": 214812,
+      "sha256": "61a9c96c5cf54950afa4d9482bb0db4dcafee3bd7ab6959dd854684724e13518"
+    },
+    "Underworld/art/estate-airfield.webp": {
+      "bytes": 23002,
+      "sha256": "259482a8c87b0db491ac9b714ad8a684e19b73c8e341a4b229ca3f6f4799b0b0"
+    },
+    "Underworld/art/estate-auction.webp": {
+      "bytes": 32350,
+      "sha256": "b92808ba17f12bd88764de74fe428a4f677c9d8ece50eb2f9f40fb7325c2f274"
+    },
+    "Underworld/art/estate-bank.webp": {
+      "bytes": 32926,
+      "sha256": "90aa69e4eec370ebafa2e54435f8d322cf27b286a23a54d2cceab894ee7cefe7"
+    },
+    "Underworld/art/estate-cardroom.webp": {
+      "bytes": 30078,
+      "sha256": "a659e607d16c5e1d852896a918cfa63aaf6dbf7c6c8b81fe47ebf27b53d1011e"
+    },
+    "Underworld/art/estate-club.webp": {
+      "bytes": 16518,
+      "sha256": "1dbbe1fbd730635eee8b7a73d4913ffc8979a6cc7ecab1964fcd84829c4a7c05"
+    },
+    "Underworld/art/estate-hotel.webp": {
+      "bytes": 24164,
+      "sha256": "f478211f937fb7c40c5f3cf31fd072afac1dff284dc40067c8e02fe17657b025"
+    },
+    "Underworld/art/estate-laundry.webp": {
+      "bytes": 21696,
+      "sha256": "cd92f26c8c7e8a198665e54dc71b5edf8f53b54624e32506ca744ecb88fa2c42"
+    },
+    "Underworld/art/estate-noodle.webp": {
+      "bytes": 25102,
+      "sha256": "fa9cbde6b565768041b0547004be8f71c62d1048571b943b40910084515b8199"
+    },
+    "Underworld/art/estate-scrap.webp": {
+      "bytes": 42908,
+      "sha256": "62b0a6174e88b530e1696fc20984c10fb9a8878636ff339d1f7c2ae2830cecae"
+    },
+    "Underworld/art/estate-theatre.webp": {
+      "bytes": 31524,
+      "sha256": "4434b4c93f36b87b48be026a805f983ddb05b65ece4808b5930041971ec07e7b"
+    },
+    "Underworld/art/estate-villa.webp": {
+      "bytes": 30332,
+      "sha256": "c994b2114090c28690de62dc6685995df9fb464740720dccaac9a071bbc00d38"
+    },
+    "Underworld/art/estate-yard.webp": {
+      "bytes": 34320,
+      "sha256": "fc9217dcb5670b74e2dee34b2859442a0628549d935e0df2cc3a6226f88032b4"
+    },
+    "Underworld/art/exchange.webp": {
+      "bytes": 213660,
+      "sha256": "f6f74fea4d13e1520d5c8061dec2a168f722da9539a2d2e4d1fb155279e92831"
+    },
+    "Underworld/art/face-0.webp": {
+      "bytes": 10654,
+      "sha256": "5219e2b31ab6ef56b43819dbfa9c73db04645043835e90d0fcc1518d6031a5b5"
+    },
+    "Underworld/art/face-1.webp": {
+      "bytes": 14640,
+      "sha256": "7cd3ae3c2bd6d3b3def06bda23a2afd1333e36860f564a0716ecb0f354ba74a4"
+    },
+    "Underworld/art/face-10.webp": {
+      "bytes": 17532,
+      "sha256": "f9030e87b42b27feeb8188b1014b9bedb0c9c579220e855db4972876b25bd59f"
+    },
+    "Underworld/art/face-11.webp": {
+      "bytes": 10808,
+      "sha256": "09700e7e525580016749adba11859cd439c62877696f6450b3e5223d346f7f69"
+    },
+    "Underworld/art/face-12.webp": {
+      "bytes": 20594,
+      "sha256": "0ccab222dcd15bbefbeb77e34837524f3b1df48ffff787397cb407ecbb2d4a2d"
+    },
+    "Underworld/art/face-13.webp": {
+      "bytes": 14076,
+      "sha256": "05bb17e456d36097e066542bb023e08e617456be6a19b720e76fe3cb366de9d2"
+    },
+    "Underworld/art/face-14.webp": {
+      "bytes": 11660,
+      "sha256": "f16f3a632d54c34385b198cbeb4018aa99692a32ef3a8f7fa62842f2da73c80b"
+    },
+    "Underworld/art/face-15.webp": {
+      "bytes": 16362,
+      "sha256": "0a4cb729ae0237a266c43e403939ea17cf38df33eb1a3cdcc769ccf0e5f6241e"
+    },
+    "Underworld/art/face-16.webp": {
+      "bytes": 20190,
+      "sha256": "bd7e41020dbc5583e99905ead33f8a40683a924af8c004b8c25ac3a3e76b48ef"
+    },
+    "Underworld/art/face-17.webp": {
+      "bytes": 18266,
+      "sha256": "69ea4db506c461f693e7a274d376646f9fad27d8c3cb5b09326c67da2b502c0a"
+    },
+    "Underworld/art/face-2.webp": {
+      "bytes": 7280,
+      "sha256": "0daa5de6e7b6e31bda92450c602d73435fcf6aa4ca73b2aaae98b7f5225e3589"
+    },
+    "Underworld/art/face-3.webp": {
+      "bytes": 10096,
+      "sha256": "e62a2214b4f16c2a9e53eb13857b08a6a3a7777693bf770202b80174a51a37bd"
+    },
+    "Underworld/art/face-4.webp": {
+      "bytes": 8254,
+      "sha256": "a6e758703a873572ea885b77678cf855d5a2bbea7d395884f2fb39b1f15bd3b0"
+    },
+    "Underworld/art/face-5.webp": {
+      "bytes": 18828,
+      "sha256": "8dd9d9c0615991a4b0a0ebf17863f24df94d060301415fce27af0806f871200f"
+    },
+    "Underworld/art/face-6.webp": {
+      "bytes": 13140,
+      "sha256": "5d6cc74ea5ed767d66f2418ea5ce1792b24e81c2d914554cace5e80379884799"
+    },
+    "Underworld/art/face-7.webp": {
+      "bytes": 11898,
+      "sha256": "5196939b303c1140c5d5e30551e5d00286301d7fee2b05a4168841606bc8739d"
+    },
+    "Underworld/art/face-8.webp": {
+      "bytes": 15206,
+      "sha256": "f7db15b46311942c27150e9a9393fca4d777617669a36e4be93e597eb254d5a7"
+    },
+    "Underworld/art/face-9.webp": {
+      "bytes": 9948,
+      "sha256": "4a4a0aecc0d4806acb15d0d0087ed1605274394ecb712670539e518764a8c427"
+    },
+    "Underworld/art/face-brannock.webp": {
+      "bytes": 62484,
+      "sha256": "6adc8124a8eaf61b3b9eda3b617f235b02510275db653a0b0f094cbb401b53b7"
+    },
+    "Underworld/art/face-mara-small.webp": {
+      "bytes": 2734,
+      "sha256": "604b3d14581906ab1e8d755597cb087ae54353adb6a4dd1078aa10dc426f331e"
+    },
+    "Underworld/art/face-marl.webp": {
+      "bytes": 65820,
+      "sha256": "e8e05eb0f7b4895c6bed6395470de6781275c815d46c0ccda57168b8afc3b2fc"
+    },
+    "Underworld/art/face-ravn.webp": {
+      "bytes": 35418,
+      "sha256": "ac89442849b872d93aa09204fe5d1b946c41e7b3ff4c87ae6b3222b96c69ff37"
+    },
+    "Underworld/art/face-sabel.webp": {
+      "bytes": 48978,
+      "sha256": "1df0e20136f9016cc9d5ad34ac75dad60af0a00cdff9dbc3f1f26a201541da52"
+    },
+    "Underworld/art/face-vell.webp": {
+      "bytes": 66400,
+      "sha256": "4b76e049750e4ea27f52f01c8888b8dc86c34a4e4359492457d9c62e505b676a"
+    },
+    "Underworld/art/gem.webp": {
+      "bytes": 2188,
+      "sha256": "a073828f5c9cb6f131bb61d5aaeb85161ff9b5ee3a9f0258cb34b12719d761c0"
+    },
+    "Underworld/art/heights.webp": {
+      "bytes": 190094,
+      "sha256": "cfc2825628934c4e9cd02c5a941dc1e1f40c3e5e2cda17abdb855a996136f0a6"
+    },
+    "Underworld/art/icon-180.png": {
+      "bytes": 56180,
+      "sha256": "1c90a981ecf4cac500eae0d01961b74318032f6de3c9aedf420e72a59ed7bdb9"
+    },
+    "Underworld/art/icon-192.png": {
+      "bytes": 63154,
+      "sha256": "66c652a713961e64e43b8a29e1d43efa18b1ce5d778e44c32fe0dbea2f22163b"
+    },
+    "Underworld/art/icon-48.png": {
+      "bytes": 4736,
+      "sha256": "3941df4dd9d497fe5c9644a9472a2c9194f6145ec4ff0c90b4ec4442b0083ae0"
+    },
+    "Underworld/art/icon-512.png": {
+      "bytes": 326690,
+      "sha256": "3d7746a317b6e2f76af0d0d785becf7c38a20718c989df430507948ccf59bce7"
+    },
+    "Underworld/art/item-axe.webp": {
+      "bytes": 3268,
+      "sha256": "3d6fac393699629f8023975565c5f4131e56470e75cada00b828088a4df9a8b6"
+    },
+    "Underworld/art/item-bullion.webp": {
+      "bytes": 8290,
+      "sha256": "5050d90d0b86e0c8d61b5ccaca09033c2e31debf771d0bff6ba71c2c98eca0c8"
+    },
+    "Underworld/art/item-cane.webp": {
+      "bytes": 1976,
+      "sha256": "eeab9fccd2b116f7da3a638f3cdb341d6a15f6acdfd246addf53f49fa68d0ad0"
+    },
+    "Underworld/art/item-carbine.webp": {
+      "bytes": 4756,
+      "sha256": "ee1557762d71fae1f116b3d8f370441e3ed506c613c980c5f9e9be4e036d12eb"
+    },
+    "Underworld/art/item-cashvan.webp": {
+      "bytes": 8024,
+      "sha256": "72a044a0183c1bb4c2ce443d42bc5edfc9c387ec5a12261fb62a8a2ced574e2f"
+    },
+    "Underworld/art/item-coach.webp": {
+      "bytes": 8952,
+      "sha256": "16df46447659d0c7ee2745b3c3a4489f42aba1a05b3156e69d94fa56814abbbb"
+    },
+    "Underworld/art/item-coat.webp": {
+      "bytes": 5610,
+      "sha256": "9e2688e7d87e6f5d5cbe8bee910e9e1bf70312eebc1d6944afaa56691b4c9a4f"
+    },
+    "Underworld/art/item-crowbar.webp": {
+      "bytes": 3066,
+      "sha256": "aa7ae303d7fcecfaecede2e5fa7e0cd8a3ca64e66de6ab52c5b08eac4e36b0f6"
+    },
+    "Underworld/art/item-cutter.webp": {
+      "bytes": 6520,
+      "sha256": "045a4e4f8f3a9ea5d560f8159d0b98ffdb2a2750e5a69e4aa57eca4a665682b4"
+    },
+    "Underworld/art/item-dipcoat.webp": {
+      "bytes": 2458,
+      "sha256": "3886afa58865f2ea8309f122fb744119b48fdadad464372fbbb6c02215c9b831"
+    },
+    "Underworld/art/item-drill.webp": {
+      "bytes": 4294,
+      "sha256": "f02f70b9d2557d37c3c803a491ab3223abe18dbfe12e177b3f6cad0beb5cb85f"
+    },
+    "Underworld/art/item-drum.webp": {
+      "bytes": 3632,
+      "sha256": "5de10725510538904d493b1ff499912f3fe0af081ee4e3cdc2ee3283014b10b6"
+    },
+    "Underworld/art/item-flatbed.webp": {
+      "bytes": 8620,
+      "sha256": "de8e99f69c3f7677295c060a9f00f48c8899019490df6b87805d8c858dec1aa6"
+    },
+    "Underworld/art/item-grapple.webp": {
+      "bytes": 9002,
+      "sha256": "894bafc8657dea881134e654e5039a6171b5d98f1875674e32b49c3b872c7298"
+    },
+    "Underworld/art/item-heli.webp": {
+      "bytes": 5710,
+      "sha256": "e02884787ec9416d7bd255ea01dea44226404583909850aafbf2287615cf760f"
+    },
+    "Underworld/art/item-hook.webp": {
+      "bytes": 3000,
+      "sha256": "c1ea3e799cb03885064e9fb07c0800fcc850a60b13b3af590c3f74cf920b9b27"
+    },
+    "Underworld/art/item-knife.webp": {
+      "bytes": 2814,
+      "sha256": "f7f0286398918ade3fe31cb1c7086793bb957fa115c6dc5b1d1039df600df401"
+    },
+    "Underworld/art/item-lance.webp": {
+      "bytes": 3328,
+      "sha256": "c84cec7e9afb5be6d5e763180e9d6b9f94cd6f3c350bea39777a2d4920602b4d"
+    },
+    "Underworld/art/item-launch.webp": {
+      "bytes": 9006,
+      "sha256": "f3f6f98566f9429739556da89bbecbc0caa3c21a442966a349410e4cde2604b9"
+    },
+    "Underworld/art/item-limo.webp": {
+      "bytes": 5106,
+      "sha256": "07ae207e03f98ff1f8f76cc28a62aef2a9b0e56602eb9d21db5fbbaaf673ac7d"
+    },
+    "Underworld/art/item-links.webp": {
+      "bytes": 10794,
+      "sha256": "4367f3190203f8d42be3e787356e4339b91edcbf34f7ed5420d8559777203ce8"
+    },
+    "Underworld/art/item-mountain.webp": {
+      "bytes": 9880,
+      "sha256": "3a599f4e60ae91de0e8bb3779fd64eea1a097ad8423da8374cfbe93ef8f0abaa"
+    },
+    "Underworld/art/item-nightset.webp": {
+      "bytes": 5732,
+      "sha256": "55ec0b1d06b4f637d9a272b55cf9665d1296df4c69e248bdaac080319f8fce0a"
+    },
+    "Underworld/art/item-picks.webp": {
+      "bytes": 13778,
+      "sha256": "654721f9d5fb344896f4642124e81da3d0817f5eab3f1ef47f5d0cbd731246d0"
+    },
+    "Underworld/art/item-plate.webp": {
+      "bytes": 6086,
+      "sha256": "e2b181415b762bd5c2173846a932c59c8ff19bdba1817989bc82564d33fa7cab"
+    },
+    "Underworld/art/item-pump.webp": {
+      "bytes": 3526,
+      "sha256": "23e09e9612bc8e17d01e893f060d700f196cc8be5c8d6594192df3915e9c928f"
+    },
+    "Underworld/art/item-rifle.webp": {
+      "bytes": 4042,
+      "sha256": "66ced2a06719fd6e71cd1edc951fedd54249a7e29386bdb2b91d1100b0dd614d"
+    },
+    "Underworld/art/item-riot.webp": {
+      "bytes": 3526,
+      "sha256": "e38f8e053fba5511466871fd4c730f95c5bcc6a5e684dbbced3c5cf24323518f"
+    },
+    "Underworld/art/item-saloon.webp": {
+      "bytes": 6236,
+      "sha256": "b278d410d7f45ff547a65d3cf302f31e784270e8ed8acda740530ae90ce0e3fc"
+    },
+    "Underworld/art/item-saw.webp": {
+      "bytes": 9508,
+      "sha256": "1e892ff00dfe21de27622197b13a99bceaee47e3f3f21989548301bd4984a35c"
+    },
+    "Underworld/art/item-service.webp": {
+      "bytes": 8858,
+      "sha256": "0557105f80720d25f1e83f944087ba6858aa71969cfb6706b145f12be2f27f04"
+    },
+    "Underworld/art/item-snub.webp": {
+      "bytes": 8494,
+      "sha256": "b4ca018d5b2f574d450f57ed72fecca8bfe62ff4c704e5802cc865c63534945c"
+    },
+    "Underworld/art/item-spreader.webp": {
+      "bytes": 6728,
+      "sha256": "3a5dfa5cef0505aecdc00ea8883acbe64ba81c28407c0b9b01b4af9d8d058da2"
+    },
+    "Underworld/art/item-steel.webp": {
+      "bytes": 6348,
+      "sha256": "750fb6a8d6c382c068022927b37b01f3d360f6811a6560fd402a0307c2c0a425"
+    },
+    "Underworld/art/item-tailored.webp": {
+      "bytes": 4146,
+      "sha256": "f71f8b5637d4e66699f6b32c8ae7e3440feecd3d82b429ad068b611eff7f2729"
+    },
+    "Underworld/art/item-van.webp": {
+      "bytes": 8104,
+      "sha256": "8c886e18323d06b6bd30d7e597a70d7fb4be997ace901772086618146f88e422"
+    },
+    "Underworld/art/item-vaultsuit.webp": {
+      "bytes": 3948,
+      "sha256": "1584957228070ad14bb407aa148c2e3d842e7201967139e7f1cb355bbbb643a6"
+    },
+    "Underworld/art/item-vest.webp": {
+      "bytes": 5902,
+      "sha256": "b77eb3a226ea6113fcba8856140ac6ed1f5f7fc36b24f6585e6a12077d6677dd"
+    },
+    "Underworld/art/job-archive.webp": {
+      "bytes": 56062,
+      "sha256": "cf77fb2e1bc8002671a965e171db6ba4a2d911c310fd7d615b6bf53653c5512d"
+    },
+    "Underworld/art/job-box.webp": {
+      "bytes": 47302,
+      "sha256": "eb8b6c9956a5fedb62b08695314dccc41d14cd9674832e727fcfbfb06b44c978"
+    },
+    "Underworld/art/job-cab.webp": {
+      "bytes": 68048,
+      "sha256": "668399fcb70dc42af5c9e9867fc119b9ea78929f3dd037e025f966d0e9b6a7fb"
+    },
+    "Underworld/art/job-cable.webp": {
+      "bytes": 58176,
+      "sha256": "50a4a3db1acbfdaa1f4b980b6149b75b730f65e702c4ff09835f7bd0b5b88ae8"
+    },
+    "Underworld/art/job-cards.webp": {
+      "bytes": 53478,
+      "sha256": "50984f0e4a5e61c2ade59e9a1ad51f0059fa299d55f224c9faa9ad4bfa8c8bff"
+    },
+    "Underworld/art/job-clerk.webp": {
+      "bytes": 49176,
+      "sha256": "a907215166f427f41cb665eea5c085dee342c9e6acfde9e355ccd126b48fd1c7"
+    },
+    "Underworld/art/job-cloak.webp": {
+      "bytes": 48044,
+      "sha256": "0b48b058b9feeda5111c30046aa99352b9085b50c354d046a974e4e105c098be"
+    },
+    "Underworld/art/job-copper.webp": {
+      "bytes": 60750,
+      "sha256": "71e8868c25db9e95f7a16f67636912cde46a168bb42e837d5a4a6d428a023b6d"
+    },
+    "Underworld/art/job-court.webp": {
+      "bytes": 57696,
+      "sha256": "9504c9856f4c48e60bd047f71bec1ea96e7657a671b734a6a6f218ea33a2b3df"
+    },
+    "Underworld/art/job-crusher.webp": {
+      "bytes": 65016,
+      "sha256": "bb51569005941afa22f997a7bf9f9d0eba633d114ef874ab26f215e88ceada62"
+    },
+    "Underworld/art/job-depot.webp": {
+      "bytes": 64932,
+      "sha256": "06af58619936183af0a9a8413cec58ca39e78e5ee64f911f537e816000abe405"
+    },
+    "Underworld/art/job-dome.webp": {
+      "bytes": 48992,
+      "sha256": "2ab1192ede5447b8ad2b425ece65fea51bf2d1aa7e486b063a5ddee3a24aabfc"
+    },
+    "Underworld/art/job-ferry.webp": {
+      "bytes": 54986,
+      "sha256": "1112f8707b3e4d50926344137c88347569e3be6fb688add482c5ce171219c1bf"
+    },
+    "Underworld/art/job-fight.webp": {
+      "bytes": 47478,
+      "sha256": "327f773f175d6837e9f5004a816a9e3ba53807d397eb720fbd847599566f3225"
+    },
+    "Underworld/art/job-gallery.webp": {
+      "bytes": 33920,
+      "sha256": "6217bfd3af557342444a3032fa8a1f4cc585becd881285cdb6cb17a5ef43fcff"
+    },
+    "Underworld/art/job-gate.webp": {
+      "bytes": 65700,
+      "sha256": "f5c2f28762b41694904e6b4748a35f0386639ec56ecbd5a3c0f295575b03a758"
+    },
+    "Underworld/art/job-jewel.webp": {
+      "bytes": 65802,
+      "sha256": "ea71ade3046f36d6ead7ec96a0ad9faa2a2ca949eeda308f811c69aa9436f28d"
+    },
+    "Underworld/art/job-ledger.webp": {
+      "bytes": 54590,
+      "sha256": "e8468d69c1ec6178cbfeb2076d0f9bb3a16455718bf604006f12b408d5d2b95e"
+    },
+    "Underworld/art/job-lot.webp": {
+      "bytes": 60704,
+      "sha256": "727da5c0df055d7fe701e4eab1e2c9eee40fdc4915b56ba0d34b53e4fb19bb4a"
+    },
+    "Underworld/art/job-mayor.webp": {
+      "bytes": 70388,
+      "sha256": "27a8286fbc855bac3f3b26c601cba213590b305fbb5e89ef85f4be646287c67c"
+    },
+    "Underworld/art/job-mint.webp": {
+      "bytes": 57018,
+      "sha256": "1bafd6fdfe031a2f3589f180c512414227f0c9046f0bb6acfbc7146f47079443"
+    },
+    "Underworld/art/job-party.webp": {
+      "bytes": 64116,
+      "sha256": "445976c177335f7f8dae9bcbfa40ac11a56fc6574a6bbd78c33e648425cba994"
+    },
+    "Underworld/art/job-patrol.webp": {
+      "bytes": 37178,
+      "sha256": "dab9fd1e71393751807bbf91a97bc031bf00819d5291883f1950adc38c52fbb2"
+    },
+    "Underworld/art/job-pier.webp": {
+      "bytes": 52556,
+      "sha256": "f4637696397c298562dbb742464349aae3ce1f80c8bacc94bda11a9a955636b8"
+    },
+    "Underworld/art/job-plates.webp": {
+      "bytes": 48714,
+      "sha256": "213fe5be3a1b1afa316e340215ae1a6d5898dff19d54dbec91f3d6a6eb33b933"
+    },
+    "Underworld/art/job-safe.webp": {
+      "bytes": 51144,
+      "sha256": "b8e445756b5c5db531821722bbb4677cfdd17ab41554b425a762cd19417ec385"
+    },
+    "Underworld/art/job-stage.webp": {
+      "bytes": 65072,
+      "sha256": "db033de99e73059e97aa414b846adf02fc78b42862a5395c6276ee4e0d7fae8e"
+    },
+    "Underworld/art/job-stalls.webp": {
+      "bytes": 63042,
+      "sha256": "cffa0355ba59d70b19a930a4bc2c9d618b3fde904904071b2d00c89556576df1"
+    },
+    "Underworld/art/job-tower.webp": {
+      "bytes": 70132,
+      "sha256": "6915b273c99d40b5e713da156081afd501458274ed7a73bb7dcd36b9501c999a"
+    },
+    "Underworld/art/job-truck.webp": {
+      "bytes": 47668,
+      "sha256": "41cac380c9bbde0450ea33e9c73d06ac85152aca53fd8eed0f8d1f3fec7214e3"
+    },
+    "Underworld/art/lantern.webp": {
+      "bytes": 213936,
+      "sha256": "c5969e8e86c2bc9f95878edc3ead42be502dd8790cc972f44fe80c56c02f2327"
+    },
+    "Underworld/art/lt-bell.webp": {
+      "bytes": 21504,
+      "sha256": "b7160d67a505964aeb45735955065a90367be5427dfde518d43de8a66cbbdc8c"
+    },
+    "Underworld/art/lt-crow.webp": {
+      "bytes": 17530,
+      "sha256": "3aa1a6ec0d39c9f8a04bdc317a3eb8e03081c8f9514d890b7e5172c8e3763a06"
+    },
+    "Underworld/art/lt-harrow.webp": {
+      "bytes": 23380,
+      "sha256": "24f8862e2ce2ddc84485acd999af2d42b6220cd69649f909120e1c14d9f3cedc"
+    },
+    "Underworld/art/lt-lune.webp": {
+      "bytes": 21692,
+      "sha256": "34d4142b96384c7d7911496a15ad4002a492ba5735dad3e62e6546f00916851d"
+    },
+    "Underworld/art/lt-moth.webp": {
+      "bytes": 19978,
+      "sha256": "4ff9fcf42282b50b79cfcf8d12453af5c1fa6c795e3db5e5d6978b178caa2d4a"
+    },
+    "Underworld/art/lt-okoro.webp": {
+      "bytes": 23122,
+      "sha256": "6b5bc8b7826657a4fbf54ff52e9ab15d5f63482cee15c10c8b29deaf0903b4d2"
+    },
+    "Underworld/art/lt-quill.webp": {
+      "bytes": 23880,
+      "sha256": "3e56249cbaee90ccef7773319d26ad499510d94fbb4786997c7cc26b73838016"
+    },
+    "Underworld/art/lt-tallow.webp": {
+      "bytes": 24382,
+      "sha256": "bbe92011e079dfd6c8fca39c641d2f1c1afe83807cd116f4e5ccc61e036e2eb0"
+    },
+    "Underworld/art/lt-vale.webp": {
+      "bytes": 20064,
+      "sha256": "55b51c69638f446d4bd616f1356ab49383003748b7bfe7ee36bbe9feec652812"
+    },
+    "Underworld/art/market.webp": {
+      "bytes": 223430,
+      "sha256": "25f45ccce7c73748f08c00a16da01601c3079277230acbf1de277c9a8b3b0e9b"
+    },
+    "Underworld/art/part-bolt.webp": {
+      "bytes": 2994,
+      "sha256": "29fc999dd2a7006a67fea92e92119997beeb5aef6e04a00ac1e89b9526611458"
+    },
+    "Underworld/art/part-brass.webp": {
+      "bytes": 4890,
+      "sha256": "5855a599540a70c3bacf20565be3c63eb5d70811277fe9dc7095a27516fb77de"
+    },
+    "Underworld/art/part-cable.webp": {
+      "bytes": 7312,
+      "sha256": "b1de7fdbeff41a1c59fa9b91ea671ca1178913237fb9d6d94cd98727ac34e599"
+    },
+    "Underworld/art/part-chain.webp": {
+      "bytes": 4916,
+      "sha256": "4d92a720113e8fab8547aa70a127db9a5bf097be5c5af3e8c08497ed3c75fa7e"
+    },
+    "Underworld/art/part-clasp.webp": {
+      "bytes": 4614,
+      "sha256": "53d8dba4bb0c366e778bac30414459d4c88fe05c724d5c6672cfae995f2bcf4b"
+    },
+    "Underworld/art/part-cord.webp": {
+      "bytes": 7116,
+      "sha256": "dbcb1a60bc431dfaab1c2d6255e45977b34d4f03397bda7b703c0077b4640d0f"
+    },
+    "Underworld/art/part-crest.webp": {
+      "bytes": 7480,
+      "sha256": "c43ac4619c654c454ac4fa6d6bad96cdf9915d744bd61bf8bac4822cd7b6b259"
+    },
+    "Underworld/art/part-dial.webp": {
+      "bytes": 7364,
+      "sha256": "c8f1c23088f09c74bb4c2e1756e2d69045a7fab2b1b9072068bb0ec2c7e4968f"
+    },
+    "Underworld/art/part-eye.webp": {
+      "bytes": 5640,
+      "sha256": "28922ecf91f5aea717d5f12dc0bb644b0ce52ff2f26d59f9835e50b4dd3b9546"
+    },
+    "Underworld/art/part-gear.webp": {
+      "bytes": 7462,
+      "sha256": "84984494ba888f81fe39947ea7004c2f7238017c77af2c7711b6dd52828bc3be"
+    },
+    "Underworld/art/part-gold.webp": {
+      "bytes": 5998,
+      "sha256": "69405af61000f4eb5edf1b152943ed2e54aea46f9ae9fc4d8c694fd18cb5aea3"
+    },
+    "Underworld/art/part-hinge.webp": {
+      "bytes": 6968,
+      "sha256": "47778dd776f75bbb1d94c3bfa64a692110273446676103c87d6b3746928fe9c5"
+    },
+    "Underworld/art/part-key.webp": {
+      "bytes": 2548,
+      "sha256": "57a94f8b4c7bf2e7413e7a0da32a9cd79f72d10e76e2fb6bd0389822dbfcc878"
+    },
+    "Underworld/art/part-knob.webp": {
+      "bytes": 6680,
+      "sha256": "dccd40d8b97dc05f902cc29a2a2275828d0f1ba67b63f10d566b26d5b923fa2c"
+    },
+    "Underworld/art/part-lens.webp": {
+      "bytes": 4832,
+      "sha256": "2331d8b8b56ba4359f6c135fe0a0ddad6893252df9d0f58d4e32b4dc84449fc7"
+    },
+    "Underworld/art/part-marble.webp": {
+      "bytes": 4410,
+      "sha256": "25d9976d237b8197657c2a5c0f469fc04139758b06f71d053f1b35a1c92f9b13"
+    },
+    "Underworld/art/part-mirror.webp": {
+      "bytes": 5476,
+      "sha256": "30e171a75824379d032710b58df2bb739040ae32161b3d4969a5532fa27efc7a"
+    },
+    "Underworld/art/part-pearl.webp": {
+      "bytes": 4832,
+      "sha256": "a508ad7c80095af035a9a836f16e37f403d2bfe985b575f20411fb4a75a36da9"
+    },
+    "Underworld/art/part-rod.webp": {
+      "bytes": 1308,
+      "sha256": "394a36ec481d61f5a52699ed611da237a6607689d6ff42129e93847024aed802"
+    },
+    "Underworld/art/part-scope.webp": {
+      "bytes": 2324,
+      "sha256": "5dbf1c0cdac6f194dceba7cd2eef4a8b748878162e50eb6efe8389daa80db074"
+    },
+    "Underworld/art/part-seal.webp": {
+      "bytes": 4788,
+      "sha256": "5c181bbaab73b3a6f3a5f43c6032746c6be16b539e3e1944b6b1a7912bd99974"
+    },
+    "Underworld/art/part-sheet.webp": {
+      "bytes": 8202,
+      "sha256": "232ea6452a509b767d99dc8ee0067bbf7fc9718585267f32430d3e0839f330d0"
+    },
+    "Underworld/art/part-spring.webp": {
+      "bytes": 2754,
+      "sha256": "f63d36a8eeabd675560e82949cef8fbc520c1a9cee9addb9b716c4a487255bad"
+    },
+    "Underworld/art/part-stock.webp": {
+      "bytes": 1954,
+      "sha256": "ee51b04cabd64945b47a50e050c7fc8137916ddf101e58d98fe91a8a3fbf4603"
+    },
+    "Underworld/art/part-string.webp": {
+      "bytes": 6704,
+      "sha256": "81d81a4619627a6045bd5d307760cac113f812d366236cb35467d6cec37a8f40"
+    },
+    "Underworld/art/part-tape.webp": {
+      "bytes": 4738,
+      "sha256": "260e7d1c62a871ab013f2cfc8c071e601e905195ef30f1cd55d9d8677be94e92"
+    },
+    "Underworld/art/part-torch.webp": {
+      "bytes": 3594,
+      "sha256": "0356decab413bebb62df6b81cc26a1095bb3d4a727a5cdffb354430203c9d2d6"
+    },
+    "Underworld/art/part-tube.webp": {
+      "bytes": 2100,
+      "sha256": "09086c09463357a35c80d4d58b657e1216ac02f86b4252f21b22cf1f0bec896b"
+    },
+    "Underworld/art/part-velvet.webp": {
+      "bytes": 4978,
+      "sha256": "4a7d944c70902ec431c67870a3dc02096c9a3e2783e314fac449dda884f6ea3a"
+    },
+    "Underworld/art/part-wire.webp": {
+      "bytes": 6082,
+      "sha256": "dd475c6b2b10f232f9504480f4743f65163e772233e7d0390b672320069f5255"
+    },
+    "Underworld/art/rival-0.webp": {
+      "bytes": 13778,
+      "sha256": "4bba633adcb2bcd844f27dc1eacfcda7ceea317febf4fcff3de22056850ff3f8"
+    },
+    "Underworld/art/rival-1.webp": {
+      "bytes": 16292,
+      "sha256": "f37fe268b85ca9cf0592fe696e84c4fdb0c9d80a18f161d759a1fccfe7c0873c"
+    },
+    "Underworld/art/rival-10.webp": {
+      "bytes": 12086,
+      "sha256": "29b60b64fd82f21448f4bba373cd2c149c7ae7966a49b6897a19ffb602fdc9f2"
+    },
+    "Underworld/art/rival-11.webp": {
+      "bytes": 10430,
+      "sha256": "3b2aef7dcfca6cbbc611d51c43496d12ec717de365b9d9627c2a0a7529958cd1"
+    },
+    "Underworld/art/rival-2.webp": {
+      "bytes": 9534,
+      "sha256": "92437ff178a84526f4d84508168da1876e5a463f8ec6ca6a2ecf902e66b1bb84"
+    },
+    "Underworld/art/rival-3.webp": {
+      "bytes": 9514,
+      "sha256": "fadcc54c8e313b22b3292eabf22705fc8ee8082cda30191af29bc9bd1f7b4bf5"
+    },
+    "Underworld/art/rival-4.webp": {
+      "bytes": 9960,
+      "sha256": "ba2acb537cd1e45d4fff26ac5306a597758a76f27f8f5c9af7b3da748c00f236"
+    },
+    "Underworld/art/rival-5.webp": {
+      "bytes": 18482,
+      "sha256": "61aecd7f4141fe6fc0032ec78af5cc3d614c00f7a25485805291223a75a97568"
+    },
+    "Underworld/art/rival-6.webp": {
+      "bytes": 14226,
+      "sha256": "a3e28e73b5ac4ab67a89e6e529b18ca912536f21f6f8846c9dfbd23c85cbe049"
+    },
+    "Underworld/art/rival-7.webp": {
+      "bytes": 11548,
+      "sha256": "9f757a37801782131fc58a34e128e7af713d091d32590f7237fb66571c8b7837"
+    },
+    "Underworld/art/rival-8.webp": {
+      "bytes": 7306,
+      "sha256": "ba53805e417653b1e0b3b98453f284be5fa103e5d9b405919b99263355c62e28"
+    },
+    "Underworld/art/rival-9.webp": {
+      "bytes": 9416,
+      "sha256": "0e6bd5ca5b82ec1584df55ce4d1ab90f907be3f39810998e4050c9c7f0d79669"
+    },
+    "Underworld/art/scene-cup.webp": {
+      "bytes": 44976,
+      "sha256": "94c516cf2d9fad5203f4d30a37d9ac0125673bfd4bf20b04fafafda29834212b"
+    },
+    "Underworld/art/scene-desk.webp": {
+      "bytes": 53226,
+      "sha256": "6259cccab63e07351afbbd89f902394b7a050164aebcfefc335c75ffd2f48266"
+    },
+    "Underworld/art/scene-street.webp": {
+      "bytes": 60394,
+      "sha256": "dbe9ef04ead01bc3e90526afd449d27b2e0d472e7f4efbe4a470b897b48d2442"
+    },
+    "Underworld/art/scene-table.webp": {
+      "bytes": 59584,
+      "sha256": "ff70b6e7f55c92e6349208d7c468179637788d4f18be97e36ee8d68a9bc0be22"
+    },
+    "Underworld/art/scene-war.webp": {
+      "bytes": 77526,
+      "sha256": "093b4614db66ded3d67bc0c38d1e16605b759e7c97c308160162e06c21aa0461"
+    },
+    "Underworld/art/scene-workshop.webp": {
+      "bytes": 47404,
+      "sha256": "1d0d5e34354e56ae9908a4aeb886a224a31fa0c8a9c6695a9d5546fd931a0a16"
+    },
+    "Underworld/art/share.jpg": {
+      "bytes": 82881,
+      "sha256": "4951eddfdda9b1c069b38bc41a39d39e594f96b7fce19509ab280d05a022883f"
+    },
+    "Underworld/art/title.webp": {
+      "bytes": 65340,
+      "sha256": "975ed2b2c0cd2981b03890a2e5efb3baf157082fddcf934026f2e30df2dc1fd6"
+    },
+    "Underworld/brand/quay-tall.webp": {
+      "bytes": 69518,
+      "sha256": "34bad5295029bacb2167da7457d7670d1c23ab566aaa3a0c70595200539fe61c"
+    },
+    "Underworld/brand/quay-wide.webp": {
+      "bytes": 60340,
+      "sha256": "d5f4212568ea1d478372d659049861a3d2f0b7e71cd78dff39e5d375c9ea8463"
+    },
+    "Underworld/brand/tile.webp": {
+      "bytes": 28474,
+      "sha256": "391fa7d28cb8de7fe481f186cedafabdf3667803eeb46bd752671f540bf9aa33"
+    },
+    "Underworld/fonts/BarlowCondensed_700Bold.woff2": {
+      "bytes": 38040,
+      "sha256": "7cdcd4271d0fa0576b7a2d97bc8ad27dc8bd955cf3daa00b0a848225bae4ee81"
+    },
+    "Underworld/fonts/BarlowCondensed_700Bold_Italic.woff2": {
+      "bytes": 39924,
+      "sha256": "d35a47780385e5f19d0f962c28edd8ab9be972d2e85def64840995ef86ff4ad6"
+    },
+    "Underworld/game.js": {
+      "bytes": 123973,
+      "sha256": "18448af119e022ebb0c11e8fcd1f452ea6f4205d9f4d6e35017827ff70006c1c"
+    },
+    "Underworld/style.css": {
+      "bytes": 44882,
+      "sha256": "da443a33af666535a8a7c6882e2d3d0d80e38578b5b6363cf9950eddaea8c190"
+    }
+  }
+}
