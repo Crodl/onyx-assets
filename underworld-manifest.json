@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": "underworld-9fb9f7a9ce138a75654e191103bd30d13f45f7f7f6d283b74839b7f76272005f",
+  "version": "underworld-cb680714d255ad6f951fff2ffa0e37ee32016215928f58c01e678b6f9a04dfef",
   "assets": {
     "Underworld/art/big-barge.webp": {
       "bytes": 51168,
@@ -971,12 +971,12 @@
       "sha256": "d35a47780385e5f19d0f962c28edd8ab9be972d2e85def64840995ef86ff4ad6"
     },
     "Underworld/game.js": {
-      "bytes": 123973,
-      "sha256": "18448af119e022ebb0c11e8fcd1f452ea6f4205d9f4d6e35017827ff70006c1c"
+      "bytes": 124652,
+      "sha256": "3ce142d17f5447e94d771ecf8f1745c0a5586ee52629ad56dfa854820fdbf658"
     },
     "Underworld/style.css": {
-      "bytes": 44882,
-      "sha256": "da443a33af666535a8a7c6882e2d3d0d80e38578b5b6363cf9950eddaea8c190"
+      "bytes": 45909,
+      "sha256": "3fbd2482ec24acab524f14728850d8f561fef4721990806c3f67661a9a8257b3"
     }
   }
 }
